@@ -789,44 +789,242 @@ var ptx_lunr_docs = [
   "url": "biostat-quizzes-24.html",
   "type": "Worksheet",
   "number": "",
+  "title": "Quiz: Inference for More than Two Proportions Attempt 2",
+  "body": " Quiz: Inference for More than Two Proportions Attempt 2   Name:                       data = matrix(c(1,2,3,4,5,6,7,8,9), nrow = 1, ncol = 1, byrow = T)      chisq.test(data, correct = F)$expected      chisq.test(data, correct = F)      chisq.test(data, p = c(...), correct = F)          A restaurant manager is interested in investigating whether the main course ordered and the dessert ordered are related. The table below shows the results of a survey.         Fish  Meat  Vegetarian    Cake  92  86  47    Ice Cream  120  93  53    Pie  132  113  37    What can be concluded at the significance level?    What is the correct statistical test to use?    Perform that test here. Include all steps of a hypothesis test      The Advanced Placement Biology class at Mount Pearl Senior High School conducted genetics experiments with fruit flies, and the results in the following table are based on the results that they obtained. Use a 0.03 significance level to test the claim that the observed frequencies agree with the proportions that were expected according to principles of genetics.         Characteristic   Red Eye\/  Normal Wing    Sepia Eye\/  Normal Wing    Red Eye\/  Vestigial Wing    Sepia Eye\/  Vestigial Wing     Frequency  43  11  16  5     Expected  Proportion           What is the correct statistical test to use?    Perform that test here. Include all steps of a hypothesis test    "
+},
+{
+  "id": "biostat-quizzes-24-3",
+  "level": "2",
+  "url": "biostat-quizzes-24.html#biostat-quizzes-24-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A restaurant manager is interested in investigating whether the main course ordered and the dessert ordered are related. The table below shows the results of a survey.         Fish  Meat  Vegetarian    Cake  92  86  47    Ice Cream  120  93  53    Pie  132  113  37    What can be concluded at the significance level?    What is the correct statistical test to use?    Perform that test here. Include all steps of a hypothesis test   "
+},
+{
+  "id": "biostat-quizzes-24-4",
+  "level": "2",
+  "url": "biostat-quizzes-24.html#biostat-quizzes-24-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The Advanced Placement Biology class at Mount Pearl Senior High School conducted genetics experiments with fruit flies, and the results in the following table are based on the results that they obtained. Use a 0.03 significance level to test the claim that the observed frequencies agree with the proportions that were expected according to principles of genetics.         Characteristic   Red Eye\/  Normal Wing    Sepia Eye\/  Normal Wing    Red Eye\/  Vestigial Wing    Sepia Eye\/  Vestigial Wing     Frequency  43  11  16  5     Expected  Proportion           What is the correct statistical test to use?    Perform that test here. Include all steps of a hypothesis test   "
+},
+{
+  "id": "biostat-quizzes-25",
+  "level": "1",
+  "url": "biostat-quizzes-25.html",
+  "type": "Worksheet",
+  "number": "",
   "title": "Quiz: Describing Numerical Data Attempt 1",
   "body": " Quiz: Describing Numerical Data Attempt 1   Name:      mean(x)  median(x)  sd(x)  var(x)  sd(x)*sqrt((n-1)\/n)  min(x)  max(x)  quantile(x, type = 2)  IQR(x, type = 2)  Lower outlier fence: Q1 - 1.5 * IQR  Upper outlier fence: Q3 + 1.5 * IQR         Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.    Histogram of sugar amounts in milligrams. The intervals from 220 to 360 milligrams have width 20 milligrams and frequencies 4, 4, 10, 14, 8, 4, and 2, respectively.    How would you best describe the meaning of the fourth bin (or class>?      Find the mean, median, and standard deviation of the following data sample.      49.8  37.4  24  43.9  16  22.1  26.3  45           The histogram below shows the ages (in years) of Honda Civic automobiles listed for sale on the Seattle Times Web site on November 26, 2003.    Histogram of car ages in years. The intervals from 2 to 18 years have width 2 years and frequencies 4, 16, 15, 9, 8, 4, 5, and 2, respectively.      What is the shape of the histogram?    Which measure fo center is most appropriate for this data?    Which is larger for this data, the mean, the median or are they approximately the same?      A box-and-whisker plot for the sample data set My Data is shown, along with additional statistics.   Horizontal box plot with minimum 20, first quartile 45, median 55, third quartile 70, and maximum 77.         Find each of the following.   Range:  Median:  Interquartile range:       Approximately what proportion of the data falls between and ? Give your answer as a decimal rounded to two decimal places.      Does the box plot suggest that the data are skewed left, skewed right, or approximately symmetric? Explain how you know.      "
 },
 {
-  "id": "biostat-quizzes-24-3-1",
+  "id": "biostat-quizzes-25-3-1",
   "level": "2",
-  "url": "biostat-quizzes-24.html#biostat-quizzes-24-3-1",
+  "url": "biostat-quizzes-25.html#biostat-quizzes-25-3-1",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
   "body": "  Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.    Histogram of sugar amounts in milligrams. The intervals from 220 to 360 milligrams have width 20 milligrams and frequencies 4, 4, 10, 14, 8, 4, and 2, respectively.    How would you best describe the meaning of the fourth bin (or class>?   "
 },
 {
-  "id": "biostat-quizzes-24-3-2",
+  "id": "biostat-quizzes-25-3-2",
   "level": "2",
-  "url": "biostat-quizzes-24.html#biostat-quizzes-24-3-2",
+  "url": "biostat-quizzes-25.html#biostat-quizzes-25-3-2",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
   "body": "  Find the mean, median, and standard deviation of the following data sample.      49.8  37.4  24  43.9  16  22.1  26.3  45      "
 },
 {
-  "id": "biostat-quizzes-24-4-1",
+  "id": "biostat-quizzes-25-4-1",
   "level": "2",
-  "url": "biostat-quizzes-24.html#biostat-quizzes-24-4-1",
+  "url": "biostat-quizzes-25.html#biostat-quizzes-25-4-1",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
   "body": "  The histogram below shows the ages (in years) of Honda Civic automobiles listed for sale on the Seattle Times Web site on November 26, 2003.    Histogram of car ages in years. The intervals from 2 to 18 years have width 2 years and frequencies 4, 16, 15, 9, 8, 4, 5, and 2, respectively.      What is the shape of the histogram?    Which measure fo center is most appropriate for this data?    Which is larger for this data, the mean, the median or are they approximately the same?   "
 },
 {
-  "id": "biostat-quizzes-24-4-2",
+  "id": "biostat-quizzes-25-4-2",
   "level": "2",
-  "url": "biostat-quizzes-24.html#biostat-quizzes-24-4-2",
+  "url": "biostat-quizzes-25.html#biostat-quizzes-25-4-2",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
   "body": "  A box-and-whisker plot for the sample data set My Data is shown, along with additional statistics.   Horizontal box plot with minimum 20, first quartile 45, median 55, third quartile 70, and maximum 77.         Find each of the following.   Range:  Median:  Interquartile range:       Approximately what proportion of the data falls between and ? Give your answer as a decimal rounded to two decimal places.      Does the box plot suggest that the data are skewed left, skewed right, or approximately symmetric? Explain how you know.    "
+},
+{
+  "id": "biostat-quizzes-26",
+  "level": "1",
+  "url": "biostat-quizzes-26.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Describing Numerical Data Attempt 2",
+  "body": " Quiz: Describing Numerical Data Attempt 2   Name:      mean(x)  median(x)  sd(x)  var(x)  sd(x)*sqrt((n-1)\/n)  min(x)  max(x)  quantile(x, type = 2)  IQR(x, type = 2)  Lower outlier fence: Q1 - 1.5 * IQR  Upper outlier fence: Q3 + 1.5 * IQR         Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.         What is the shape of the histogram?      How do the mean and median compare to one another?      What is the best choice of statistic to represent the center of the data?       Find the mean, median, and standard deviation of the following data sample.      129.8  129.8  129.8  90.9  85.9  114.5  106.4  91.1  104.1  105.4           Suppose the mean of 10 numbers in a data set is 30. If the number 19 is included as an additional data value, what would be the new mean? Record the result below accurate to two decimal places.      A box-and-whisker plot for the sample data set My Data is shown, along with additional statistics.          Find each of the following.   Range:  Median:  Interquartile range:       Approximately what proportion of the data falls between and ? Give your answer as a decimal rounded to two decimal places.      Does the box plot suggest that the data are skewed left, skewed right, or approximately symmetric? Explain how you know.      "
+},
+{
+  "id": "biostat-quizzes-26-3-1",
+  "level": "2",
+  "url": "biostat-quizzes-26.html#biostat-quizzes-26-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.         What is the shape of the histogram?      How do the mean and median compare to one another?      What is the best choice of statistic to represent the center of the data?    "
+},
+{
+  "id": "biostat-quizzes-26-3-2",
+  "level": "2",
+  "url": "biostat-quizzes-26.html#biostat-quizzes-26-3-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find the mean, median, and standard deviation of the following data sample.      129.8  129.8  129.8  90.9  85.9  114.5  106.4  91.1  104.1  105.4      "
+},
+{
+  "id": "biostat-quizzes-26-4-1",
+  "level": "2",
+  "url": "biostat-quizzes-26.html#biostat-quizzes-26-4-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Suppose the mean of 10 numbers in a data set is 30. If the number 19 is included as an additional data value, what would be the new mean? Record the result below accurate to two decimal places.   "
+},
+{
+  "id": "biostat-quizzes-26-4-2",
+  "level": "2",
+  "url": "biostat-quizzes-26.html#biostat-quizzes-26-4-2",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A box-and-whisker plot for the sample data set My Data is shown, along with additional statistics.          Find each of the following.   Range:  Median:  Interquartile range:       Approximately what proportion of the data falls between and ? Give your answer as a decimal rounded to two decimal places.      Does the box plot suggest that the data are skewed left, skewed right, or approximately symmetric? Explain how you know.    "
+},
+{
+  "id": "quiz-t-f-distributions-att-1",
+  "level": "1",
+  "url": "quiz-t-f-distributions-att-1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: <span class=\"process-math\">\\(t\\)<\/span> and <span class=\"process-math\">\\(F\\)<\/span> Distributions Attempt 1",
+  "body": " Quiz: and Distributions Attempt 1   Name:     pt(q, df, lower.tail = ...)  qt(p, df, lower.tail = ...)  pf(q, df1, df2, lower.tail = ...)  qf(p, df1, df2, lower.tail = ...)         Let have a -distribution with degrees of freedom. Find the cutoff described in each part. Round your answers to two decimal places.    Find such that .    Find such that .    Find the positive cutoff such that .        A botanist compares the mean stem growth of seedlings with a reference value using a standardized statistic . has a -distribution with degrees of freedom. Use this distribution for all three parts. Round probabilities to four decimal places and the cutoff values to two decimal places.    What is the probability that is greater than ?    What is the probability that is between and ?      A medical laboratory compares the variability in repeated measurements of a blood glucose control solution from analyzer A and analyzer B. Let be the sample variance for analyzer A divided by the sample variance for analyzer B. Assume independent samples from normally distributed populations with equal variances. Under this model, has an -distribution with numerator degrees of freedom and denominator degrees of freedom . Use this distribution for all three parts. Round probabilities to four decimal places and the cutoff to two decimal places.    What is the probability that the variance ratio is less than ?    What is the probability that the variance ratio is less than or greater than ?    Find the cutoff such that of the variance ratios are below .     "
+},
+{
+  "id": "quiz-t-f-distributions-att-1-3-1",
+  "level": "2",
+  "url": "quiz-t-f-distributions-att-1.html#quiz-t-f-distributions-att-1-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Let have a -distribution with degrees of freedom. Find the cutoff described in each part. Round your answers to two decimal places.    Find such that .    Find such that .    Find the positive cutoff such that .   "
+},
+{
+  "id": "quiz-t-f-distributions-att-1-4-1",
+  "level": "2",
+  "url": "quiz-t-f-distributions-att-1.html#quiz-t-f-distributions-att-1-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A botanist compares the mean stem growth of seedlings with a reference value using a standardized statistic . has a -distribution with degrees of freedom. Use this distribution for all three parts. Round probabilities to four decimal places and the cutoff values to two decimal places.    What is the probability that is greater than ?    What is the probability that is between and ?   "
+},
+{
+  "id": "quiz-t-f-distributions-att-1-4-2",
+  "level": "2",
+  "url": "quiz-t-f-distributions-att-1.html#quiz-t-f-distributions-att-1-4-2",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A medical laboratory compares the variability in repeated measurements of a blood glucose control solution from analyzer A and analyzer B. Let be the sample variance for analyzer A divided by the sample variance for analyzer B. Assume independent samples from normally distributed populations with equal variances. Under this model, has an -distribution with numerator degrees of freedom and denominator degrees of freedom . Use this distribution for all three parts. Round probabilities to four decimal places and the cutoff to two decimal places.    What is the probability that the variance ratio is less than ?    What is the probability that the variance ratio is less than or greater than ?    Find the cutoff such that of the variance ratios are below .   "
+},
+{
+  "id": "quiz-t-f-distributions-att-2",
+  "level": "1",
+  "url": "quiz-t-f-distributions-att-2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: <span class=\"process-math\">\\(t\\)<\/span> and <span class=\"process-math\">\\(F\\)<\/span> Distributions Attempt 2",
+  "body": " Quiz: and Distributions Attempt 2   Name:     pt(q, df, lower.tail = ...)  qt(p, df, lower.tail = ...)  pf(q, df1, df2, lower.tail = ...)  qf(p, df1, df2, lower.tail = ...)         Let have a -distribution with degrees of freedom. Find the cutoff described in each part. Round your answers to two decimal places.    Find such that .    Find such that .    Find the positive cutoff such that .        A health researcher compares mean systolic blood pressure with a reference value using a standardized statistic . has a -distribution with degrees of freedom. Use this distribution for all three parts. Round probabilities to four decimal places and the cutoff values to two decimal places.    What is the probability that is less than ?    What is the probability that is less than or greater than ?      A biologist compares the variability in enzyme activity under two growth conditions. Let be the sample variance under condition A divided by the sample variance under condition B. Assume independent samples from normally distributed populations with equal variances. Under this model, has an -distribution with numerator degrees of freedom and denominator degrees of freedom . Use this distribution for all three parts. Round probabilities to four decimal places and the cutoff to two decimal places.    What is the probability that the variance ratio is greater than ?    What is the probability that the variance ratio is between and ?    Find the cutoff such that of the variance ratios are above .     "
+},
+{
+  "id": "quiz-t-f-distributions-att-2-3-1",
+  "level": "2",
+  "url": "quiz-t-f-distributions-att-2.html#quiz-t-f-distributions-att-2-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Let have a -distribution with degrees of freedom. Find the cutoff described in each part. Round your answers to two decimal places.    Find such that .    Find such that .    Find the positive cutoff such that .   "
+},
+{
+  "id": "quiz-t-f-distributions-att-2-4-1",
+  "level": "2",
+  "url": "quiz-t-f-distributions-att-2.html#quiz-t-f-distributions-att-2-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A health researcher compares mean systolic blood pressure with a reference value using a standardized statistic . has a -distribution with degrees of freedom. Use this distribution for all three parts. Round probabilities to four decimal places and the cutoff values to two decimal places.    What is the probability that is less than ?    What is the probability that is less than or greater than ?   "
+},
+{
+  "id": "quiz-t-f-distributions-att-2-4-2",
+  "level": "2",
+  "url": "quiz-t-f-distributions-att-2.html#quiz-t-f-distributions-att-2-4-2",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A biologist compares the variability in enzyme activity under two growth conditions. Let be the sample variance under condition A divided by the sample variance under condition B. Assume independent samples from normally distributed populations with equal variances. Under this model, has an -distribution with numerator degrees of freedom and denominator degrees of freedom . Use this distribution for all three parts. Round probabilities to four decimal places and the cutoff to two decimal places.    What is the probability that the variance ratio is greater than ?    What is the probability that the variance ratio is between and ?    Find the cutoff such that of the variance ratios are above .   "
+},
+{
+  "id": "quiz-inference-one-mean-att-1",
+  "level": "1",
+  "url": "quiz-inference-one-mean-att-1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Inference for One Mean Attempt 1",
+  "body": " Quiz: Inference for One Mean Attempt 1   Name:       hist(x)      qqnorm(x)      qqline(x)      shapiro.test(x)            qt(c, df, lower.tail = ...)                          t.test(data, conf.level = ..., alternative = ...)$conf.int           t.test(data, mu = mu0, alternative = ...)           A survey of 11 private colleges in the United States found the following endowments, measured in millions of dollars.  130.2, 123.4, 210.1, 210.9, 222.7, 169.9, 113.9, 211.8, 263.1, 238.6, 178.9    Construct and interpret a confidence interval for the mean endowment of all private colleges in the United States.    Based on your interval, is it plausible that the mean endowment of all private colleges in the United States is less than 190 million dollars? Explain.        The following lead concentrations, measured in micrograms per gram ( ), came from samples of Ayurvedic medicines manufactured in the United States.  5.9, 12.5, 15.2, 17, 17.7, 18.6, 8.7, 8.2, 12.8, 3, 11, 13, 13.3  At the significance level, test the claim that the mean lead concentration for all such medicines is at most .     "
+},
+{
+  "id": "quiz-inference-one-mean-att-1-3-1",
+  "level": "2",
+  "url": "quiz-inference-one-mean-att-1.html#quiz-inference-one-mean-att-1-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A survey of 11 private colleges in the United States found the following endowments, measured in millions of dollars.  130.2, 123.4, 210.1, 210.9, 222.7, 169.9, 113.9, 211.8, 263.1, 238.6, 178.9    Construct and interpret a confidence interval for the mean endowment of all private colleges in the United States.    Based on your interval, is it plausible that the mean endowment of all private colleges in the United States is less than 190 million dollars? Explain.   "
+},
+{
+  "id": "quiz-inference-one-mean-att-1-4-1",
+  "level": "2",
+  "url": "quiz-inference-one-mean-att-1.html#quiz-inference-one-mean-att-1-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The following lead concentrations, measured in micrograms per gram ( ), came from samples of Ayurvedic medicines manufactured in the United States.  5.9, 12.5, 15.2, 17, 17.7, 18.6, 8.7, 8.2, 12.8, 3, 11, 13, 13.3  At the significance level, test the claim that the mean lead concentration for all such medicines is at most .   "
+},
+{
+  "id": "quiz-inference-one-mean-att-2",
+  "level": "1",
+  "url": "quiz-inference-one-mean-att-2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Inference for One Mean Attempt 2",
+  "body": " Quiz: Inference for One Mean Attempt 2   Name:       hist(x)      qqnorm(x)      qqline(x)      shapiro.test(x)            qt(c, df, lower.tail = ...)                          t.test(data, conf.level = ..., alternative = ...)$conf.int           t.test(data, mu = mu0, alternative = ...)           An incubation period is the time between contracting a virus and the onset of symptoms. A researcher surveyed randomly selected local hospitals and obtained incubation periods for 50 patients with the novel coronavirus. The sample mean was 5.64 days and the sample standard deviation was 1.82 days.    Construct and interpret a confidence interval for the mean incubation period of the novel coronavirus.    Based on your interval, is it plausible that the mean incubation period of the novel coronavirus is greater than 10 days? Explain.        The FBI reported that the mean loss per purse-snatching offense in 2004 was $399. This year, a random sample of 33 purse-snatching offenses had a mean loss of $436.01 and a sample standard deviation of $31.84.  At the significance level, do the data provide sufficient evidence that this year's mean loss per offense differs from the 2004 mean?     "
+},
+{
+  "id": "quiz-inference-one-mean-att-2-3-1",
+  "level": "2",
+  "url": "quiz-inference-one-mean-att-2.html#quiz-inference-one-mean-att-2-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  An incubation period is the time between contracting a virus and the onset of symptoms. A researcher surveyed randomly selected local hospitals and obtained incubation periods for 50 patients with the novel coronavirus. The sample mean was 5.64 days and the sample standard deviation was 1.82 days.    Construct and interpret a confidence interval for the mean incubation period of the novel coronavirus.    Based on your interval, is it plausible that the mean incubation period of the novel coronavirus is greater than 10 days? Explain.   "
+},
+{
+  "id": "quiz-inference-one-mean-att-2-4-1",
+  "level": "2",
+  "url": "quiz-inference-one-mean-att-2.html#quiz-inference-one-mean-att-2-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The FBI reported that the mean loss per purse-snatching offense in 2004 was $399. This year, a random sample of 33 purse-snatching offenses had a mean loss of $436.01 and a sample standard deviation of $31.84.  At the significance level, do the data provide sufficient evidence that this year's mean loss per offense differs from the 2004 mean?   "
 },
 {
   "id": "sec-quiz-basics-of-voting",
@@ -2121,8 +2319,8 @@ var ptx_lunr_docs = [
   "url": "lib-art-quizzes-35.html",
   "type": "Worksheet",
   "number": "",
-  "title": "Quiz: Sets Attempt 1",
-  "body": " Quiz: Sets Attempt 1   Name:       Let be the universal set. Let and be subsets of , where      List the elements of .      List the elements of .        Let the universal set be the letters through : . Let List the elements of .       Suppose Albers Elementary School has 42 teachers and Bothel Elementary School has 27 teachers. If 20 teachers teach at both Albers and Bothel, compute the total number of teachers employed at Albers and Bothel combined.       In a survey of 150 pet owners, 96 said they own a dog, and 16 said they own a cat. Seven said they own both a dog and a cat. How many owned neither a cat nor a dog?    "
+  "title": "Quiz: Annuities and Loans Attempt 2",
+  "body": " Quiz: Annuities and Loans Attempt 2   Name:              You deposit $1000 each year into an account earning 6% interest compounded annually. How much will you have in the account in 25 years?      You have $400,000 saved for retirement. Your account earns 5% interest. How much will you be able to pull out each month, if you want to be able to take withdrawals for 15 years?      You want to buy a $251,000 home. You plan to pay 10% as a down payment, and take out a 30 year loan for the rest.    How much is the loan amount going to be?    What will your monthly payments be if the interest rate is 6%?    "
 },
 {
   "id": "lib-art-quizzes-35-3",
@@ -2131,7 +2329,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  Let be the universal set. Let and be subsets of , where      List the elements of .      List the elements of .    "
+  "body": "  You deposit $1000 each year into an account earning 6% interest compounded annually. How much will you have in the account in 25 years?   "
 },
 {
   "id": "lib-art-quizzes-35-4",
@@ -2140,7 +2338,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Let the universal set be the letters through : . Let List the elements of .   "
+  "body": "  You have $400,000 saved for retirement. Your account earns 5% interest. How much will you be able to pull out each month, if you want to be able to take withdrawals for 15 years?   "
 },
 {
   "id": "lib-art-quizzes-35-5",
@@ -2149,16 +2347,313 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
+  "body": "  You want to buy a $251,000 home. You plan to pay 10% as a down payment, and take out a 30 year loan for the rest.    How much is the loan amount going to be?    What will your monthly payments be if the interest rate is 6%?   "
+},
+{
+  "id": "lib-art-quizzes-36",
+  "level": "1",
+  "url": "lib-art-quizzes-36.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Sets Attempt 1",
+  "body": " Quiz: Sets Attempt 1   Name:       Let be the universal set. Let and be subsets of , where      List the elements of .      List the elements of .        Let the universal set be the letters through : . Let List the elements of .       Suppose Albers Elementary School has 42 teachers and Bothel Elementary School has 27 teachers. If 20 teachers teach at both Albers and Bothel, compute the total number of teachers employed at Albers and Bothel combined.       In a survey of 150 pet owners, 96 said they own a dog, and 16 said they own a cat. Seven said they own both a dog and a cat. How many owned neither a cat nor a dog?    "
+},
+{
+  "id": "lib-art-quizzes-36-3",
+  "level": "2",
+  "url": "lib-art-quizzes-36.html#lib-art-quizzes-36-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Let be the universal set. Let and be subsets of , where      List the elements of .      List the elements of .    "
+},
+{
+  "id": "lib-art-quizzes-36-4",
+  "level": "2",
+  "url": "lib-art-quizzes-36.html#lib-art-quizzes-36-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Let the universal set be the letters through : . Let List the elements of .   "
+},
+{
+  "id": "lib-art-quizzes-36-5",
+  "level": "2",
+  "url": "lib-art-quizzes-36.html#lib-art-quizzes-36-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
   "body": "  Suppose Albers Elementary School has 42 teachers and Bothel Elementary School has 27 teachers. If 20 teachers teach at both Albers and Bothel, compute the total number of teachers employed at Albers and Bothel combined.   "
 },
 {
-  "id": "lib-art-quizzes-35-6",
+  "id": "lib-art-quizzes-36-6",
   "level": "2",
-  "url": "lib-art-quizzes-35.html#lib-art-quizzes-35-6",
+  "url": "lib-art-quizzes-36.html#lib-art-quizzes-36-6",
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
   "body": "  In a survey of 150 pet owners, 96 said they own a dog, and 16 said they own a cat. Seven said they own both a dog and a cat. How many owned neither a cat nor a dog?   "
+},
+{
+  "id": "lib-art-quizzes-37",
+  "level": "1",
+  "url": "lib-art-quizzes-37.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Sets Attempt 2",
+  "body": " Quiz: Sets Attempt 2   Name:       Let be the universal set. Let and be subsets of , where      Find the number of elements in .      Find the number of elements in .        Let the universal set be the letters through : . Let List the elements of .       In the last several weeks, 21 days saw rain and 44 days saw high winds. In that same time period, 55 days saw either rain or high winds. How many days saw both rain and high winds?       In a survey of 49 pet owners, 23 said they own a dog, and 20 said they own a cat. Fifteen said they own both a dog and a cat. How many owned a dog but not a cat?    "
+},
+{
+  "id": "lib-art-quizzes-37-3",
+  "level": "2",
+  "url": "lib-art-quizzes-37.html#lib-art-quizzes-37-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Let be the universal set. Let and be subsets of , where      Find the number of elements in .      Find the number of elements in .    "
+},
+{
+  "id": "lib-art-quizzes-37-4",
+  "level": "2",
+  "url": "lib-art-quizzes-37.html#lib-art-quizzes-37-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Let the universal set be the letters through : . Let List the elements of .   "
+},
+{
+  "id": "lib-art-quizzes-37-5",
+  "level": "2",
+  "url": "lib-art-quizzes-37.html#lib-art-quizzes-37-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  In the last several weeks, 21 days saw rain and 44 days saw high winds. In that same time period, 55 days saw either rain or high winds. How many days saw both rain and high winds?   "
+},
+{
+  "id": "lib-art-quizzes-37-6",
+  "level": "2",
+  "url": "lib-art-quizzes-37.html#lib-art-quizzes-37-6",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  In a survey of 49 pet owners, 23 said they own a dog, and 20 said they own a cat. Fifteen said they own both a dog and a cat. How many owned a dog but not a cat?   "
+},
+{
+  "id": "lib-art-quizzes-38",
+  "level": "1",
+  "url": "lib-art-quizzes-38.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Statistics, Data, and Sampling Methods Attempt 1",
+  "body": " Quiz: Statistics, Data, and Sampling Methods Attempt 1   Name:      The city of Raleigh has 6200 registered voters. There are two candidates for city council in an upcoming election: Brown and Feliz. The day before the election, a telephone poll of 350 randomly selected registered voters was conducted. 205 said they'd vote for Brown, 114 said they'd vote for Feliz, and 31 were undecided. Describe the population the surveyors are really interested in.      For each scenario, choose the term that best describes the given value.  Choices: Descriptive Statistics, Inferential Statistics, Statistic, Parameter, Sample, Population.    A large national bank calculated the average age of all 3,277 employees, finding it to be 37.1 years. The number was used to plan for future staffing and training initiatives. Which term best describes the value 37.1?    A graduate business student surveyed 57 local entrepreneurs about their monthly revenue and found an average of $19,791. She included this figure in her class presentation about small business performance. Which term best describes the value $19,791?      Identify the sampling method used in each scenario.  Choices: Simple Random, Systematic, Stratified, Cluster, Convenience.    A pollster randomly selects 10 zip codes and surveys all households there.    A researcher surveys every 15th person passing through a mall entrance.    "
+},
+{
+  "id": "lib-art-quizzes-38-3",
+  "level": "2",
+  "url": "lib-art-quizzes-38.html#lib-art-quizzes-38-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The city of Raleigh has 6200 registered voters. There are two candidates for city council in an upcoming election: Brown and Feliz. The day before the election, a telephone poll of 350 randomly selected registered voters was conducted. 205 said they'd vote for Brown, 114 said they'd vote for Feliz, and 31 were undecided. Describe the population the surveyors are really interested in.   "
+},
+{
+  "id": "lib-art-quizzes-38-4",
+  "level": "2",
+  "url": "lib-art-quizzes-38.html#lib-art-quizzes-38-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  For each scenario, choose the term that best describes the given value.  Choices: Descriptive Statistics, Inferential Statistics, Statistic, Parameter, Sample, Population.    A large national bank calculated the average age of all 3,277 employees, finding it to be 37.1 years. The number was used to plan for future staffing and training initiatives. Which term best describes the value 37.1?    A graduate business student surveyed 57 local entrepreneurs about their monthly revenue and found an average of $19,791. She included this figure in her class presentation about small business performance. Which term best describes the value $19,791?   "
+},
+{
+  "id": "lib-art-quizzes-38-5",
+  "level": "2",
+  "url": "lib-art-quizzes-38.html#lib-art-quizzes-38-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Identify the sampling method used in each scenario.  Choices: Simple Random, Systematic, Stratified, Cluster, Convenience.    A pollster randomly selects 10 zip codes and surveys all households there.    A researcher surveys every 15th person passing through a mall entrance.   "
+},
+{
+  "id": "lib-art-quizzes-39",
+  "level": "1",
+  "url": "lib-art-quizzes-39.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Statistics, Data, and Sampling Methods Attempt 2",
+  "body": " Quiz: Statistics, Data, and Sampling Methods Attempt 2   Name:      The city of Raleigh has 11700 registered voters. There are two candidates for city council in an upcoming election: Brown and Feliz. The day before the election, a telephone poll of 350 randomly selected registered voters was conducted. 157 said they'd vote for Brown, 184 said they'd vote for Feliz, and 9 were undecided. Describe the sample for this survey.      For each scenario, choose the term that best describes the given value.  Choices: Descriptive Statistics, Inferential Statistics, Statistic, Parameter, Sample, Population.    The finance department of a regional construction company calculated the average annual salary of all full-time employees and found it to be $52,900. This figure was used to plan the next year's payroll budget. Which term best describes the value $52,900?    A graduate business student surveyed local entrepreneurs about their monthly revenue and found an average of $17,336. She included this figure in her class presentation about small business performance. Which term best describes the value $17,336?      Identify the sampling method used in each scenario.  Choices: Simple Random, Systematic, Stratified, Cluster, Convenience.    In a study, the sample is chosen by surveying every third customer entering a store.    In a study, the sample is chosen by randomly selecting 7 classrooms and testing every student in those classrooms.    "
+},
+{
+  "id": "lib-art-quizzes-39-3",
+  "level": "2",
+  "url": "lib-art-quizzes-39.html#lib-art-quizzes-39-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The city of Raleigh has 11700 registered voters. There are two candidates for city council in an upcoming election: Brown and Feliz. The day before the election, a telephone poll of 350 randomly selected registered voters was conducted. 157 said they'd vote for Brown, 184 said they'd vote for Feliz, and 9 were undecided. Describe the sample for this survey.   "
+},
+{
+  "id": "lib-art-quizzes-39-4",
+  "level": "2",
+  "url": "lib-art-quizzes-39.html#lib-art-quizzes-39-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  For each scenario, choose the term that best describes the given value.  Choices: Descriptive Statistics, Inferential Statistics, Statistic, Parameter, Sample, Population.    The finance department of a regional construction company calculated the average annual salary of all full-time employees and found it to be $52,900. This figure was used to plan the next year's payroll budget. Which term best describes the value $52,900?    A graduate business student surveyed local entrepreneurs about their monthly revenue and found an average of $17,336. She included this figure in her class presentation about small business performance. Which term best describes the value $17,336?   "
+},
+{
+  "id": "lib-art-quizzes-39-5",
+  "level": "2",
+  "url": "lib-art-quizzes-39.html#lib-art-quizzes-39-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Identify the sampling method used in each scenario.  Choices: Simple Random, Systematic, Stratified, Cluster, Convenience.    In a study, the sample is chosen by surveying every third customer entering a store.    In a study, the sample is chosen by randomly selecting 7 classrooms and testing every student in those classrooms.   "
+},
+{
+  "id": "lib-art-quizzes-40",
+  "level": "1",
+  "url": "lib-art-quizzes-40.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Measuring Data Attempt 1",
+  "body": " Quiz: Measuring Data Attempt 1   Name:              Every year, the students at a school are given a musical aptitude test that rates them from 0 (no musical aptitude) to 5 (high musical aptitude). This year's results were:    Aptitude Score  0  1  2  3  4  5    Frequency  1  6  6  6  1  4      Find the average (mean) aptitude score.    Find the median aptitude score.      A sample was done, collecting the data below. Calculate the standard deviation, to one decimal place. Data: 2, 9, 6, 1, 12.      Find the five-number summary for the following data. Use the Locator\/Percentile method, not your calculator. Data: 20, 21, 35, 44, 50, 53, 64, 65, 84, 88, 89.    "
+},
+{
+  "id": "lib-art-quizzes-40-3",
+  "level": "2",
+  "url": "lib-art-quizzes-40.html#lib-art-quizzes-40-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Every year, the students at a school are given a musical aptitude test that rates them from 0 (no musical aptitude) to 5 (high musical aptitude). This year's results were:    Aptitude Score  0  1  2  3  4  5    Frequency  1  6  6  6  1  4      Find the average (mean) aptitude score.    Find the median aptitude score.   "
+},
+{
+  "id": "lib-art-quizzes-40-4",
+  "level": "2",
+  "url": "lib-art-quizzes-40.html#lib-art-quizzes-40-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A sample was done, collecting the data below. Calculate the standard deviation, to one decimal place. Data: 2, 9, 6, 1, 12.   "
+},
+{
+  "id": "lib-art-quizzes-40-5",
+  "level": "2",
+  "url": "lib-art-quizzes-40.html#lib-art-quizzes-40-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Find the five-number summary for the following data. Use the Locator\/Percentile method, not your calculator. Data: 20, 21, 35, 44, 50, 53, 64, 65, 84, 88, 89.   "
+},
+{
+  "id": "lib-art-quizzes-41",
+  "level": "1",
+  "url": "lib-art-quizzes-41.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Measuring Data Attempt 2",
+  "body": " Quiz: Measuring Data Attempt 2   Name:              Amina has surveyed their 25 classmates about the number of cars in their household and received the following frequency table:    Number of Cars  Frequency  Cumulative Frequency    0  7  7    1  4  11    2  3  14    3  3  17    4  2  19    5  3  22    6  3  25    Total  25       Find the mean. Round to two decimal places.    Find the median. Round to one decimal place.    Find the mode(s). Enter DNE if there are no modes.      Consider the following data values. These are all data values, not a frequency table. Data: 2, 4, 15, 17, 21, 23, 27, 40, 46, 47, 81, 91, 99.    What is the sample standard deviation? Round to two decimal places.    Give the five-number summary for the data.      Consider the data set: 4, 2, 9, 5, 3, 1, 1, 7, 6.    Find the average (mean).    Find the median.    "
+},
+{
+  "id": "lib-art-quizzes-41-3",
+  "level": "2",
+  "url": "lib-art-quizzes-41.html#lib-art-quizzes-41-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Amina has surveyed their 25 classmates about the number of cars in their household and received the following frequency table:    Number of Cars  Frequency  Cumulative Frequency    0  7  7    1  4  11    2  3  14    3  3  17    4  2  19    5  3  22    6  3  25    Total  25       Find the mean. Round to two decimal places.    Find the median. Round to one decimal place.    Find the mode(s). Enter DNE if there are no modes.   "
+},
+{
+  "id": "lib-art-quizzes-41-4",
+  "level": "2",
+  "url": "lib-art-quizzes-41.html#lib-art-quizzes-41-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Consider the following data values. These are all data values, not a frequency table. Data: 2, 4, 15, 17, 21, 23, 27, 40, 46, 47, 81, 91, 99.    What is the sample standard deviation? Round to two decimal places.    Give the five-number summary for the data.   "
+},
+{
+  "id": "lib-art-quizzes-41-5",
+  "level": "2",
+  "url": "lib-art-quizzes-41.html#lib-art-quizzes-41-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Consider the data set: 4, 2, 9, 5, 3, 1, 1, 7, 6.    Find the average (mean).    Find the median.   "
+},
+{
+  "id": "lib-art-quizzes-42",
+  "level": "1",
+  "url": "lib-art-quizzes-42.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Presenting Data Graphically Attempt 1",
+  "body": " Quiz: Presenting Data Graphically Attempt 1   Name:      The graph below shows the number of visits to the nurse’s office by students in Ms. Rose’s class during the current school year.   Bar graph showing the number of students by number of visits to the nurse’s office.     How many students are represented on this graph?    How many students visited the nurse’s office less than 3 times during this school year?      Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data?    What is that spread?    What quarter has the largest spread of data?    What is that spread?    Find the interquartile range (IQR).      Data were collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below. Which statement best describes the meaning of one of the bars in the histogram?   Histogram of sugar amounts in organic snacks.      14 snacks have about 74 mg of sugar.    74 snacks have 14 mg of sugar.    74 snacks have between 72 and 76 mg of sugar.    The largest number of snacks have 14 mg of sugar.    None of these.       "
+},
+{
+  "id": "lib-art-quizzes-42-3",
+  "level": "2",
+  "url": "lib-art-quizzes-42.html#lib-art-quizzes-42-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The graph below shows the number of visits to the nurse’s office by students in Ms. Rose’s class during the current school year.   Bar graph showing the number of students by number of visits to the nurse’s office.     How many students are represented on this graph?    How many students visited the nurse’s office less than 3 times during this school year?   "
+},
+{
+  "id": "lib-art-quizzes-42-4",
+  "level": "2",
+  "url": "lib-art-quizzes-42.html#lib-art-quizzes-42-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data?    What is that spread?    What quarter has the largest spread of data?    What is that spread?    Find the interquartile range (IQR).   "
+},
+{
+  "id": "lib-art-quizzes-42-5",
+  "level": "2",
+  "url": "lib-art-quizzes-42.html#lib-art-quizzes-42-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Data were collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below. Which statement best describes the meaning of one of the bars in the histogram?   Histogram of sugar amounts in organic snacks.      14 snacks have about 74 mg of sugar.    74 snacks have 14 mg of sugar.    74 snacks have between 72 and 76 mg of sugar.    The largest number of snacks have 14 mg of sugar.    None of these.      "
+},
+{
+  "id": "lib-art-quizzes-43",
+  "level": "1",
+  "url": "lib-art-quizzes-43.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Presenting Data Graphically Attempt 2",
+  "body": " Quiz: Presenting Data Graphically Attempt 2   Name:      A restaurant recorded how many tacos were included in each order for a single day. This data is summarized in the histogram below.   Histogram showing frequencies of orders by number of tacos.     How many orders were placed on this day?    How many times did an order contain at least 6 tacos?      Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data?    What is that spread?    What quarter has the largest spread of data?    What is that spread?    Find the interquartile range (IQR).      Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.   Histogram showing frequencies of sugar amounts in organic snacks.     What is the most frequent amount of sugar for this data set?    What is the frequency of the most frequent amount of sugar?    "
+},
+{
+  "id": "lib-art-quizzes-43-3",
+  "level": "2",
+  "url": "lib-art-quizzes-43.html#lib-art-quizzes-43-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A restaurant recorded how many tacos were included in each order for a single day. This data is summarized in the histogram below.   Histogram showing frequencies of orders by number of tacos.     How many orders were placed on this day?    How many times did an order contain at least 6 tacos?   "
+},
+{
+  "id": "lib-art-quizzes-43-4",
+  "level": "2",
+  "url": "lib-art-quizzes-43.html#lib-art-quizzes-43-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data?    What is that spread?    What quarter has the largest spread of data?    What is that spread?    Find the interquartile range (IQR).   "
+},
+{
+  "id": "lib-art-quizzes-43-5",
+  "level": "2",
+  "url": "lib-art-quizzes-43.html#lib-art-quizzes-43-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.   Histogram showing frequencies of sugar amounts in organic snacks.     What is the most frequent amount of sugar for this data set?    What is the frequency of the most frequent amount of sugar?   "
 }
 ]
 

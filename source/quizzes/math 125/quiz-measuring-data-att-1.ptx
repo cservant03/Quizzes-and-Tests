@@ -1,22 +1,12 @@
-<!-- Questions adapted from the supplied MyOpenMath bank. License: https://www.myopenmath.com/course/showlicense.php?id=7039-7040-7041-1040-7063-1259061-562386-6747-1830707-1792396-756378-431339 -->
 <worksheet>
   <title>Quiz: Measuring Data Attempt 1</title>
   <introduction>
-    <p>Name: <fillin characters="45"/>
-    </p>
-    <assemblage>
-      <p>
-        <m>\bar{x}=\dfrac{\sum x_i}{n}\qquad \bar{x}=\dfrac{\sum x_i f_i}{\sum f_i}</m>
-      </p>
-      <p>
-        <m>s=\sqrt{\dfrac{\sum (x_i-\bar{x})^2}{n-1}}</m>
-      </p>
-    </assemblage>
+    <p>Name: <fillin characters="45"/></p>    
   </introduction>
   <exercise>
     <introduction>
       <p>Every year, the students at a school are given a musical aptitude test that rates them from 0 (no musical aptitude) to 5 (high musical aptitude). This year's results were:</p>
-      <tabular>
+      <tabular top = "medium" bottom="medium" right = "medium" left = "medium">
         <row header="yes">
           <cell>Aptitude Score</cell>
           <cell>0</cell>
@@ -46,12 +36,14 @@
   </exercise>
   <exercise workspace="1.6in">
     <statement>
-      <p>A sample was done, collecting the data below. Calculate the standard deviation, to one decimal place. Data: 2, 9, 6, 1, 12.</p>
+      <p>A sample was done, collecting the data below. Calculate the standard deviation, to one decimal place.</p>
+      <p>Data: 2, 9, 6, 1, 12.</p>
     </statement>
   </exercise>
   <exercise workspace="1.1in">
     <statement>
-      <p>Find the five-number summary for the following data. Use the Locator/Percentile method, not your calculator. Data: 20, 21, 35, 44, 50, 53, 64, 65, 84, 88, 89.</p>
+      <p>Find the five-number summary for the following data.</p>
+      <p>Data: 20, 21, 35, 44, 50, 53, 64, 65, 84, 88, 89.</p>
     </statement>
   </exercise>
 </worksheet>

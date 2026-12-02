@@ -1,55 +1,50 @@
-<!-- Questions adapted from the supplied MyOpenMath bank. License: https://www.myopenmath.com/course/showlicense.php?id=1871526-1841972-1925544-1903938-318278-1871503-1862150-170936-170935-170934-170933-153699-539555-210904 -->
 <worksheet>
   <title>Quiz: Presenting Data Graphically Attempt 1</title>
   <introduction>
     <p>Name: <fillin characters="45"/>
     </p>
   </introduction>
-  <exercise>
-    <introduction>
-      <p>The graph below shows the number of visits to the nurse’s office by students in Ms. Rose’s class during the current school year.</p>
-      <image source="quiz-graphs/nurse-visits.png" width="48%">
-        <description>Bar graph showing the number of students by number of visits to the nurse’s office.</description>
-      </image>
-    </introduction>
-    <task workspace="0.3in">
-      <p>How many students are represented on this graph?</p>
-    </task>
-    <task workspace="0.3in">
-      <p>How many students visited the nurse’s office less than 3 times during this school year?</p>
-    </task>
-  </exercise>
+  
   <exercise>
     <introduction>
       <p>Consider the boxplot below.</p>
-      <image source="quiz-graphs/boxplot-a.png" width="60%">
-        <description>A horizontal boxplot with labeled whisker endpoints, quartiles, and median.</description>
+      <image source="images/boxplot-a.png" width="60%">
+        <description><p>A horizontal boxplot with labeled whisker endpoints, quartiles, and median.</p></description>
       </image>
     </introduction>
     <task workspace="0.2in">
-      <p>What quarter has the smallest spread of data?</p>
+      <p>What quarter has the smallest spread of data? What is that spread?</p>
     </task>
     <task workspace="0.2in">
-      <p>What is that spread?</p>
+      <p>What quarter has the largest spread of data? What is that spread?</p>
     </task>
     <task workspace="0.2in">
-      <p>What quarter has the largest spread of data?</p>
-    </task>
-    <task workspace="0.2in">
-      <p>What is that spread?</p>
-    </task>
-    <task workspace="0.25in">
       <p>Find the interquartile range (IQR).</p>
     </task>
   </exercise>
-  <exercise workspace="0.3in">
+  
+  <exercise>
+    <introduction>
+      <p>The graph below shows the number of visits to the nurse's office by students in Ms. Rose's class during the current school year.</p>
+      <image source="images/nurse-visits.png" width="48%">
+        <description><p>Bar graph showing the number of students by number of visits to the nurse's office.</p></description>
+      </image>
+    </introduction>
+    <task workspace="0.2in">
+      <p>How many students are represented on this graph?</p>
+    </task>
+    <task workspace="0.2in">
+      <p>How many students visited the nurse's office less than 3 times during this school year?</p>
+    </task>
+  </exercise>
+  <exercise>
     <statement>
       <p>Data were collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below. Which statement best describes the meaning of one of the bars in the histogram?</p>
-      <image source="quiz-graphs/sugar-a.png" width="43%">
-        <description>Histogram of sugar amounts in organic snacks.</description>
+      <image source="images/sugar-a.png" width="43%">
+        <description><p>Histogram of sugar amounts in organic snacks.</p></description>
       </image>
       <p>
-        <ol>
+        <ol marker="(a)">
           <li>
             <p>14 snacks have about 74 mg of sugar.</p>
           </li>
