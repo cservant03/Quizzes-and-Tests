@@ -1,0 +1,46 @@
+<worksheet>
+  <title>Quiz: Annuities and Loans Attempt 2</title>
+  <introduction>    
+    <p>
+      Name: <fillin characters="45"/>
+    </p>
+    <assemblage>
+      <p>
+        <m>
+          A = \dfrac{d \left( \left( 1 + \frac{r}{n} \right)^{nt} - 1 \right)}{\left( \dfrac{r}{n} \right)} \qquad
+          P = \dfrac{w \left( 1 - \left( 1 + \frac{r}{n} \right)^{-nt} \right)}{\left( \dfrac{r}{n} \right)}
+        </m>
+      </p>
+      <p>
+        <m>
+          P = \dfrac{\ell \left( 1 - \left( 1 + \frac{r}{n} \right)^{-nt} \right)}{\left( \dfrac{r}{n} \right)} \qquad
+          I = A - P
+        </m>
+      </p>
+    </assemblage>
+  </introduction>
+  
+  <exercise workspace="2in">
+    <statement>
+      <p>You deposit $1000 each year into an account earning 6% interest compounded annually. How much will you have in the account in 25 years?</p>
+    </statement>
+  </exercise>
+  
+  <exercise workspace="2in">
+    <statement>
+      <p>You have $400,000 saved for retirement. Your account earns 5% interest. How much will you be able to pull out each month, if you want to be able to take withdrawals for 15 years?</p>
+    </statement>
+  </exercise>
+  
+  <exercise>
+    <introduction>
+      <p>You want to buy a $251,000 home. You plan to pay 10% as a down payment, and take out a 30 year loan for the rest.</p>
+    </introduction>
+    <task workspace="0.5in">
+      <p>How much is the loan amount going to be?</p>
+    </task>
+    <task workspace="2in">
+      <p>What will your monthly payments be if the interest rate is 6%?</p>
+    </task>
+  </exercise>
+</worksheet>

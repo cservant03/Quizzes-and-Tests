@@ -1,0 +1,37 @@
+<!-- Questions adapted from the supplied MyOpenMath bank. License: https://www.myopenmath.com/course/showlicense.php?id=6912-6741-6742-6731-6732-6743-6733-6733-1626091-1360460-1843681-1843680-1841946-1841944-744073 -->
+<worksheet>
+  <title>Quiz: Statistics, Data, and Sampling Methods Attempt 1</title>
+  <introduction>
+    <p>Name: <fillin characters="45"/>
+    </p>
+  </introduction>
+  <exercise workspace="0.5in">
+    <statement>
+      <p>The city of Raleigh has 6200 registered voters. There are two candidates for city council in an upcoming election: Brown and Feliz. The day before the election, a telephone poll of 350 randomly selected registered voters was conducted. 205 said they'd vote for Brown, 114 said they'd vote for Feliz, and 31 were undecided. Describe the population the surveyors are really interested in.</p>
+    </statement>
+  </exercise>
+  <exercise>
+    <introduction>
+      <p>For each scenario, choose the term that best describes the given value.</p>
+      <p>Choices: Descriptive Statistics, Inferential Statistics, Statistic, Parameter, Sample, Population.</p>
+    </introduction>
+    <task workspace="0.35in">
+      <p>A large national bank calculated the average age of all 3,277 employees, finding it to be 37.1 years. The number was used to plan for future staffing and training initiatives. Which term best describes the value 37.1?</p>
+    </task>
+    <task workspace="0.35in">
+      <p>A graduate business student surveyed 57 local entrepreneurs about their monthly revenue and found an average of $19,791. She included this figure in her class presentation about small business performance. Which term best describes the value $19,791?</p>
+    </task>
+  </exercise>
+  <exercise>
+    <introduction>
+      <p>Identify the sampling method used in each scenario.</p>
+      <p>Choices: Simple Random, Systematic, Stratified, Cluster, Convenience.</p>
+    </introduction>
+    <task workspace="0.35in">
+      <p>A pollster randomly selects 10 zip codes and surveys all households there.</p>
+    </task>
+    <task workspace="0.35in">
+      <p>A researcher surveys every 15th person passing through a mall entrance.</p>
+    </task>
+  </exercise>
+</worksheet>

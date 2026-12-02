@@ -1,0 +1,72 @@
+<worksheet xml:id="quiz-t-f-distributions-att-1">
+  <title>Quiz: <m>t</m> and <m>F</m> Distributions Attempt 1</title>
+
+  <introduction>
+    <p>Name: <fillin characters="45"/></p>
+    <assemblage>
+      <p>
+        <ul>
+          <li><p><c>pt(q, df, lower.tail = ...)</c></p></li>
+          <li><p><c>qt(p, df, lower.tail = ...)</c></p></li>
+          <li><p><c>pf(q, df1, df2, lower.tail = ...)</c></p></li>
+          <li><p><c>qf(p, df1, df2, lower.tail = ...)</c></p></li>
+        </ul>
+      </p>
+    </assemblage>
+  </introduction>
+
+  <page>
+    <exercise>
+      <introduction>
+        <p>
+          Let <m>T</m> have a <m>t</m>-distribution with <m>14</m> degrees of freedom.
+          Find the cutoff <m>c</m> described in each part. Round your answers to two decimal places.
+        </p>
+      </introduction>
+      <task workspace="0.25in">
+        <p>Find <m>c</m> such that <m>P(T &lt; c) = 0.05</m>.</p>
+      </task>
+      <task workspace="0.25in">
+        <p>Find <m>c</m> such that <m>P(T &gt; c) = 0.04</m>.</p>
+      </task>
+      <task workspace="0.25in">
+        <p>Find the positive cutoff <m>c</m> such that <m>P(-c &lt; T &lt; c) = 0.90</m>.</p>
+      </task>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise>
+      <introduction>
+        <p>
+          A botanist compares the mean stem growth of seedlings with a reference value using a standardized statistic <m>T</m>. <m>T</m> has a <m>t</m>-distribution with <m>13</m> degrees of freedom.
+          Use this distribution for all three parts. Round probabilities to four decimal places and the cutoff values to two decimal places.
+        </p>
+      </introduction>
+      <task workspace="0.25in">
+        <p>What is the probability that <m>T</m> is greater than <m>1.9</m>?</p>
+      </task>
+      <task workspace="0.25in">
+        <p>What is the probability that <m>T</m> is between <m>-1.75</m> and <m>1.8</m>?</p>
+      </task>
+    </exercise>
+    
+    <exercise>
+      <introduction>
+        <p>
+          A medical laboratory compares the variability in repeated measurements of a blood glucose control solution from analyzer A and analyzer B. Let <m>F</m> be the sample variance for analyzer A divided by the sample variance for analyzer B. Assume independent samples from normally distributed populations with equal variances. Under this model, <m>F</m> has an <m>F</m>-distribution with numerator degrees of freedom <m>9</m> and denominator degrees of freedom <m>18</m>.
+          Use this distribution for all three parts. Round probabilities to four decimal places and the cutoff to two decimal places.
+        </p>
+      </introduction>
+      <task workspace="0.25in">
+        <p>What is the probability that the variance ratio is less than <m>1.05</m>?</p>
+      </task>
+      <task workspace="0.25in">
+        <p>What is the probability that the variance ratio is less than <m>0.9</m> or greater than <m>2.4</m>?</p>
+      </task>
+      <task workspace="0.25in">
+        <p>Find the cutoff <m>c</m> such that <m>10\%</m> of the variance ratios are below <m>c</m>.</p>
+      </task>
+    </exercise>
+  </page>
+</worksheet>

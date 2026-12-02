@@ -43,8 +43,16 @@
       <xi:include href="./quizzes/math 132b/quiz-inference-for-two-proportions-att-2.ptx"/>
 
       <xi:include href="./quizzes/math 132b/quiz-inference-for-more-than-two-prop-att-1.ptx"/>
+      <xi:include href="./quizzes/math 132b/quiz-inference-for-more-than-two-prop-att-2.ptx"/>
 
       <xi:include href="./quizzes/math 132b/quiz-describing-numerical-data-att-1.ptx"/>
+      <xi:include href="./quizzes/math 132b/quiz-describing-numerical-data-att-2.ptx"/>
+
+      <xi:include href="./quizzes/math 132b/quiz-student-t-and-F-distributions-att-1.ptx"/>
+      <xi:include href="./quizzes/math 132b/quiz-student-t-and-F-distributions-att-2.ptx"/>
+
+      <xi:include href="./quizzes/math 132b/quiz-inference-for-one-mean-att-1.ptx"/>
+      <xi:include href="./quizzes/math 132b/quiz-inference-for-one-mean-att-2.ptx"/>
     </chapter>
 
     <chapter xml:id="lib-art-quizzes">
@@ -99,8 +107,19 @@
       <!-- <xi:include href="./quizzes/math 125/quiz-simple-and-compound-interest-att-3.ptx"/> -->
 
       <xi:include href="./quizzes/math 125/quiz-annuities-and-loans-att-1.ptx"/>
+      <xi:include href="./quizzes/math 125/quiz-annuities-and-loans-att-2.ptx"/>
 
       <xi:include href="./quizzes/math 125/quiz-sets-att-1.ptx"/>
+      <xi:include href="./quizzes/math 125/quiz-sets-att-2.ptx"/>
+
+      <xi:include href="./quizzes/math 125/quiz-stats-data-sampling-att-1.ptx"/>
+      <xi:include href="./quizzes/math 125/quiz-stats-data-sampling-att-2.ptx"/>
+
+      <xi:include href="./quizzes/math 125/quiz-measuring-data-att-1.ptx"/>
+      <xi:include href="./quizzes/math 125/quiz-measuring-data-att-2.ptx"/>
+
+      <xi:include href="./quizzes/math 125/quiz-presenting-data-graphically-att-1.ptx"/>
+      <xi:include href="./quizzes/math 125/quiz-presenting-data-graphically-att-2.ptx"/>
     </chapter>
     </book>
   </pretext>

@@ -1,0 +1,109 @@
+<worksheet xml:id="quiz-inference-one-mean-att-2">
+  <title>Quiz: Inference for One Mean Attempt 2</title>
+
+  <introduction>
+    <p>Name: <fillin characters="45"/></p>
+    <assemblage>
+      <p>
+        <ul cols="2">
+          <li>
+            <p>
+                <c>hist(x)</c>
+            </p>
+        </li>
+        <li>
+            <p>
+                <c>qqnorm(x)</c>
+            </p>
+        </li>
+        <li>
+            <p>
+                <c>qqline(x)</c>
+            </p>
+        </li>
+        <li>
+            <p>
+                <c>shapiro.test(x)</c>
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>df=n-1</m>
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>t^*=</m> <c>qt(c, df, lower.tail = ...)</c>
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>SE=\dfrac{s}{\sqrt{n}}</m>
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>\left(\bar{x}-t^*\dfrac{s}{\sqrt{n}},\bar{x}+t^*\dfrac{s}{\sqrt{n}}\right)</m>
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>\left(\bar{x}-t^*\dfrac{s}{\sqrt{n}},\infty\right)</m>
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>\left(-\infty,\bar{x}+t^*\dfrac{s}{\sqrt{n}}\right)</m>
+            </p>
+        </li>
+        <li>
+            <p>
+                <c>t.test(data, conf.level = ..., alternative = ...)$conf.int</c>
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>t=\dfrac{\bar{x}-\mu_0}{s/\sqrt{n}}</m>
+            </p>
+        </li>
+        <li>
+            <p>
+                <c>t.test(data, mu = mu0, alternative = ...)</c>
+            </p>
+        </li>
+        </ul>
+      </p>
+    </assemblage>
+  </introduction>
+
+  <page>
+    <exercise>
+      <introduction>
+        <p>An incubation period is the time between contracting a virus and the onset of
+          symptoms. A researcher surveyed randomly selected local hospitals and obtained
+          incubation periods for 50 patients with the novel coronavirus. The sample mean
+          was 5.64 days and the sample standard deviation was 1.82 days.</p>
+      </introduction>
+      <task workspace="2in">
+        <p>Construct and interpret a <m>95\%</m> confidence interval for the mean incubation
+          period of the novel coronavirus.</p>
+      </task>
+      <task workspace="0.8in">
+        <p>Based on your interval, is it plausible that the mean incubation period
+          of the novel coronavirus is greater than 10 days? Explain.</p>
+      </task>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise workspace="2in">
+      <statement>
+        <p>The FBI reported that the mean loss per purse-snatching offense in 2004 was
+          $399. This year, a random sample of 33 purse-snatching offenses had a
+          mean loss of $436.01 and a sample standard deviation of $31.84.</p>
+        <p>At the <m>\alpha=0.05</m> significance level, do the data provide sufficient
+          evidence that this year's mean loss per offense differs from the 2004 mean?</p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

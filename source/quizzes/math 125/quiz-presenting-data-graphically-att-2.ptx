@@ -1,0 +1,59 @@
+<!-- Questions adapted from the supplied MyOpenMath bank. License: https://www.myopenmath.com/course/showlicense.php?id=1871526-1841972-1925544-1903938-318278-1871503-1862150-170936-170935-170934-170933-153699-539555-210904 -->
+<worksheet>
+  <title>Quiz: Presenting Data Graphically Attempt 2</title>
+  <introduction>
+    <p>Name: <fillin characters="45"/>
+    </p>
+  </introduction>
+  <exercise>
+    <introduction>
+      <p>A restaurant recorded how many tacos were included in each order for a single day. This data is summarized in the histogram below.</p>
+      <image source="quiz-graphs/taco-orders.png" width="45%">
+        <description>Histogram showing frequencies of orders by number of tacos.</description>
+      </image>
+    </introduction>
+    <task workspace="0.3in">
+      <p>How many orders were placed on this day?</p>
+    </task>
+    <task workspace="0.3in">
+      <p>How many times did an order contain at least 6 tacos?</p>
+    </task>
+  </exercise>
+  <exercise>
+    <introduction>
+      <p>Consider the boxplot below.</p>
+      <image source="quiz-graphs/boxplot-b.png" width="60%">
+        <description>A horizontal boxplot with labeled whisker endpoints, quartiles, and median.</description>
+      </image>
+    </introduction>
+    <task workspace="0.2in">
+      <p>What quarter has the smallest spread of data?</p>
+    </task>
+    <task workspace="0.2in">
+      <p>What is that spread?</p>
+    </task>
+    <task workspace="0.2in">
+      <p>What quarter has the largest spread of data?</p>
+    </task>
+    <task workspace="0.2in">
+      <p>What is that spread?</p>
+    </task>
+    <task workspace="0.25in">
+      <p>Find the interquartile range (IQR).</p>
+    </task>
+  </exercise>
+  <exercise>
+    <introduction>
+      <p>Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.</p>
+      <image source="quiz-graphs/sugar-b.png" width="43%">
+        <description>Histogram showing frequencies of sugar amounts in organic snacks.</description>
+      </image>
+    </introduction>
+    <task workspace="0.3in">
+      <p>What is the most frequent amount of sugar for this data set?</p>
+    </task>
+    <task workspace="0.3in">
+      <p>What is the frequency of the most frequent amount of sugar?</p>
+    </task>
+  </exercise>
+</worksheet>

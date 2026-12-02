@@ -1,0 +1,160 @@
+<worksheet>
+  <title>Quiz: Inference for More than Two Proportions Attempt 2</title>
+
+  <introduction>
+    <p>
+      Name: <fillin characters="45"/>
+    </p>
+
+    <assemblage>
+      <p>
+        <ul>
+          <li>
+            <p>
+              <m>\chi^2=\sum \dfrac{(O-E)^2}{E}</m>
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>E_{ij}=\dfrac{(\text{row }i\text{ total})(\text{column }j\text{ total})} {\text{grand total}} \text{ where } \text{df}=(r-1)(c-1)</m>
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>E_i=np_i \text{ where } \text{df}=k-1</m>
+            </p>
+          </li>
+          <li>
+            <p>
+              <c>data = matrix(c(1,2,3,4,5,6,7,8,9), nrow = 1, ncol = 1, byrow = T)</c>
+            </p>
+          </li>
+          <li>
+            <p>
+              <c>chisq.test(data, correct = F)$expected</c>
+            </p>
+          </li>
+          <li>
+            <p>
+              <c>chisq.test(data, correct = F)</c>
+            </p>
+          </li>
+          <li>
+            <p>
+              <c>chisq.test(data, p = c(...), correct = F)</c>
+            </p>
+          </li>
+        </ul>        
+      </p>
+    </assemblage>
+  </introduction>
+
+  <exercise>
+    <introduction>
+      <p>
+        A restaurant manager is interested in investigating whether the main course ordered and the dessert ordered are related. The table below shows the results of a survey.
+      </p>
+
+      <tabular row-headers="yes" halign="center"
+        top="minor" bottom="minor" left="minor" right="minor">
+          <col halign="left"/>
+          <col/>
+          <col/>
+          <col/>
+
+          <row header="yes">
+              <cell/>
+              <cell>Fish</cell>
+              <cell>Meat</cell>
+              <cell>Vegetarian</cell>
+          </row>
+          <row>
+              <cell>Cake</cell>
+              <cell>92</cell>
+              <cell>86</cell>
+              <cell>47</cell>
+          </row>
+          <row>
+              <cell>Ice Cream</cell>
+              <cell>120</cell>
+              <cell>93</cell>
+              <cell>53</cell>
+          </row>
+          <row>
+              <cell>Pie</cell>
+              <cell>132</cell>
+              <cell>113</cell>
+              <cell>37</cell>
+          </row>
+      </tabular>
+        
+      <p>What can be concluded at the <m>\alpha = 0.10</m> significance level?</p>
+      </introduction>
+      <task workspace="0.1in">
+        <p>What is the correct statistical test to use?</p>
+      </task>
+      <task workspace="1in">
+        <p>Perform that test here. Include all steps of a hypothesis test</p>
+      </task>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        The Advanced Placement Biology class at Mount Pearl Senior High School conducted genetics experiments with fruit flies, and the results in the following table are based on the results that they obtained. Use a 0.03 significance level to test the claim that the observed frequencies agree with the proportions that were expected according to principles of genetics.
+      </p>
+      
+      <tabular row-headers="yes" halign="center"
+         top="minor" bottom="minor" left="minor" right="minor">
+          <col halign="left"/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+
+          <row header="yes">
+              <cell>Characteristic</cell>
+              <cell>
+                  <line>Red Eye/</line>
+                  <line>Normal Wing</line>
+              </cell>
+              <cell>
+                  <line>Sepia Eye/</line>
+                  <line>Normal Wing</line>
+              </cell>
+              <cell>
+                  <line>Red Eye/</line>
+                  <line>Vestigial Wing</line>
+              </cell>
+              <cell>
+                  <line>Sepia Eye/</line>
+                  <line>Vestigial Wing</line>
+              </cell>
+          </row>
+          <row>
+              <cell>Frequency</cell>
+              <cell>43</cell>
+              <cell>11</cell>
+              <cell>16</cell>
+              <cell>5</cell>
+          </row>
+          <row>
+              <cell>
+                  <line>Expected</line>
+                  <line>Proportion</line>
+              </cell>
+              <cell><m>\dfrac{9}{16}</m></cell>
+              <cell><m>\dfrac{3}{16}</m></cell>
+              <cell><m>\dfrac{3}{16}</m></cell>
+              <cell><m>\dfrac{1}{16}</m></cell>
+          </row>
+      </tabular>
+    </introduction>
+    <task workspace=".1in">
+        <p>What is the correct statistical test to use?</p>
+      </task>
+      <task workspace="5in">
+        <p>Perform that test here. Include all steps of a hypothesis test</p>
+      </task>
+  </exercise>
+</worksheet>

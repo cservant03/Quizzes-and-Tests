@@ -1,0 +1,142 @@
+<worksheet>
+  <title>Quiz: Describing Numerical Data Attempt 2</title>
+
+  <introduction>
+    <p>
+      Name: <fillin characters="45"/>
+    </p>
+
+    <assemblage>
+      <p>
+        <ul cols="2">
+          <li><p><c>mean(x)</c></p></li>
+          <li><p><c>median(x)</c></p></li>
+          <li><p><c>sd(x)</c></p></li>
+          <li><p><c>var(x)</c></p></li>
+          <li><p><c>sd(x)*sqrt((n-1)/n)</c></p></li>
+          <li><p><c>min(x)</c></p></li>
+          <li><p><c>max(x)</c></p></li>
+          <li><p><c>quantile(x, type = 2)</c></p></li>
+          <li><p><c>IQR(x, type = 2)</c></p></li>
+          <li><p>Lower outlier fence: Q1 - 1.5 * IQR</p></li>
+          <li><p>Upper outlier fence: Q3 + 1.5 * IQR</p></li>
+        </ul>
+      </p>
+    </assemblage>
+  </introduction>
+  <page>
+  <exercise workspace=".5in">
+    <introduction>
+      <p>
+        Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.
+      </p>
+      <p>
+        <image source="images/hsgpa.png" width="25%">
+        </image>
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          What is the shape of the histogram?
+        </p>
+      </statement>
+    </task>
+    <task workspace=".25in">
+      <statement>
+        <p>
+          How do the mean and median compare to one another?
+        </p>
+      </statement>
+    </task>
+    <task workspace=".25in">
+      <statement>
+        <p>
+          What is the best choice of statistic to represent the center of the data?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise workspace="0.5in">
+    <statement>
+      <p>
+        Find the mean, median, and standard deviation of the following data sample.
+      </p>
+      <p>
+        <tabular row-headers="yes" halign="center" valign="middle"
+         top="medium" left="medium" bottom="medium" right="medium">
+          <row>
+            <cell right="medium"><m>x</m></cell>
+            <cell>129.8</cell>
+            <cell>129.8</cell>
+            <cell>129.8</cell>
+            <cell>90.9</cell>
+            <cell>85.9</cell>
+            <cell>114.5</cell>
+            <cell>106.4</cell>
+            <cell>91.1</cell>
+            <cell>104.1</cell>
+            <cell>105.4</cell>
+          </row>
+        </tabular>
+      </p>
+    </statement>
+  </exercise>
+</page>
+<page>
+  <exercise workspace="2in">
+    <statement>
+      <p>
+        Suppose the mean of 10 numbers in a data set is 30. If the number 19 is included as an additional data value, what would be the new mean? Record the result below accurate to two decimal places.
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise>
+    <introduction>
+      <p>
+        A box-and-whisker plot for the sample data set <q>My Data</q> is shown, along with additional statistics.
+      </p>
+
+      <image source="images/my-data-boxplot2.png" width="40%">
+      </image>
+
+      <p>
+        <me>\bar{x}=43.8 \qquad s=18.1 \qquad n=81</me>
+      </p>
+    </introduction>
+
+    <task>
+      <statement>
+        <p>Find each of the following.</p>
+        <ul cols="3">
+          <li><p>Range: </p></li>
+          <li><p>Median: </p></li>
+          <li><p>Interquartile range:</p></li>
+        </ul>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Approximately what proportion of the data falls between
+          <m>29</m> and <m>54</m>? Give your answer as a decimal
+          rounded to two decimal places.
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+          Does the box plot suggest that the data are skewed left,
+          skewed right, or approximately symmetric?
+          Explain how you know.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+  </page>
+</worksheet>
