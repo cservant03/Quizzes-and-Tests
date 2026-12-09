@@ -1027,6 +1027,114 @@ var ptx_lunr_docs = [
   "body": "  The FBI reported that the mean loss per purse-snatching offense in 2004 was $399. This year, a random sample of 33 purse-snatching offenses had a mean loss of $436.01 and a sample standard deviation of $31.84.  At the significance level, do the data provide sufficient evidence that this year's mean loss per offense differs from the 2004 mean?   "
 },
 {
+  "id": "quiz-inference-two-means-att-1",
+  "level": "1",
+  "url": "quiz-inference-two-means-att-1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Inference for Two Means Attempt 1",
+  "body": " Quiz: Inference for Two Means Attempt 1   Name:     t.test(x, y, mu = mu0, alternative = \"greater\", \"less\", or \"two.sided\", paired = T) or t.test(d, mu = mu0, alternative = \"greater\", \"less\", or \"two.sided\")     t.test(x, y, mu = mu0, alternative = \"greater\", \"less\", or \"two.sided\")       In a study of DDT exposure and breast cancer, researchers measured blood levels of DDE, a byproduct of DDT. Women diagnosed with breast cancer over a six-year period were matched with healthy controls on age, menopausal status, and date of blood donation.  For each pair, the difference was the patient's DDE level minus the control's. The differences had a mean of ng\/mL and a standard deviation of ng\/mL. At , test the claim that the mean blood levels of DDE are the same for women with breast cancer and for healthy controls.      Claim:  Opposite:  :  :       Find the test statistic. Round to two decimal places.      Find the -value rounded to four decimal places or the critical value rounded to two decimal places.      What decision can be made?      State your conclusion about the claim in context.       In a randomized controlled trial of children with viral croup, children received low-humidity treatment and other children received high-humidity treatment. After one hour, the low-humidity group had a mean Westley Croup Score of with a standard deviation of . The high-humidity group had a mean score of with a standard deviation of .  At , test the claim that the two population mean scores are equal. Assume unequal population variances. Use low humidity (group 1) minus high humidity (group 2).      Claim:  Opposite:  :  :       Find the test statistic. Round to two decimal places.      Find the -value rounded to four decimal places or the critical value rounded to two decimal places.      What decision can be made?      State your conclusion about the claim in context.     "
+},
+{
+  "id": "two-means-a1-dde",
+  "level": "2",
+  "url": "quiz-inference-two-means-att-1.html#two-means-a1-dde",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  In a study of DDT exposure and breast cancer, researchers measured blood levels of DDE, a byproduct of DDT. Women diagnosed with breast cancer over a six-year period were matched with healthy controls on age, menopausal status, and date of blood donation.  For each pair, the difference was the patient's DDE level minus the control's. The differences had a mean of ng\/mL and a standard deviation of ng\/mL. At , test the claim that the mean blood levels of DDE are the same for women with breast cancer and for healthy controls.      Claim:  Opposite:  :  :       Find the test statistic. Round to two decimal places.      Find the -value rounded to four decimal places or the critical value rounded to two decimal places.      What decision can be made?      State your conclusion about the claim in context.    "
+},
+{
+  "id": "two-means-a1-croup",
+  "level": "2",
+  "url": "quiz-inference-two-means-att-1.html#two-means-a1-croup",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  In a randomized controlled trial of children with viral croup, children received low-humidity treatment and other children received high-humidity treatment. After one hour, the low-humidity group had a mean Westley Croup Score of with a standard deviation of . The high-humidity group had a mean score of with a standard deviation of .  At , test the claim that the two population mean scores are equal. Assume unequal population variances. Use low humidity (group 1) minus high humidity (group 2).      Claim:  Opposite:  :  :       Find the test statistic. Round to two decimal places.      Find the -value rounded to four decimal places or the critical value rounded to two decimal places.      What decision can be made?      State your conclusion about the claim in context.    "
+},
+{
+  "id": "quiz-inference-two-means-att-2",
+  "level": "1",
+  "url": "quiz-inference-two-means-att-2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Inference for Two Means Attempt 2",
+  "body": " Quiz: Inference for Two Means Attempt 2   Name:  For the claim and each hypothesis, circle one parameter and one comparison symbol in each row. Write the comparison value to the right of your selections.       In a randomized, double-blind, placebo-controlled trial, researchers tested echinacea as a treatment for upper respiratory infections in children. Among children treated with echinacea, the mean number of days with fever was , with a standard deviation of days. Among children given a placebo, the mean was , with a standard deviation of days.  At , test the claim that echinacea reduces the mean number of days with fever. Assume unequal population variances. Use echinacea (group 1) minus placebo (group 2).   Claim    Find the test statistic. Round to two decimal places.  Find the -value. Round to four decimal places.  Circle your decision. Reject or Fail to reject .  State your conclusion about the claim in context.  Was a hypothesis test necessary to answer this claim? Why or why not?          Captopril is a drug designed to lower systolic blood pressure. Each subject’s systolic blood pressure was measured before and after the drug was taken. The readings are given in mm Hg.  At , is there sufficient evidence to support the claim that captopril lowers systolic blood pressure? Assume that systolic blood pressures are normally distributed. For each subject, use .           Subject 1 2 3 4 5 6    Before (mm Hg) 116 141 137 139 102 148    After (mm Hg) 110 106 85 95 82 82     Claim    Find the critical value or values. Round to two decimal places.   Mark the critical value or values on the axis and shade the rejection region.   Unshaded t curve centered at zero. The horizontal axis is labeled at each integer from minus four to four.    Find the test statistic. Round to two decimal places.  Circle your decision. Reject or Fail to reject .  State your conclusion about the claim in context.      "
+},
+{
+  "id": "two-means-a2-echinacea",
+  "level": "2",
+  "url": "quiz-inference-two-means-att-2.html#two-means-a2-echinacea",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  In a randomized, double-blind, placebo-controlled trial, researchers tested echinacea as a treatment for upper respiratory infections in children. Among children treated with echinacea, the mean number of days with fever was , with a standard deviation of days. Among children given a placebo, the mean was , with a standard deviation of days.  At , test the claim that echinacea reduces the mean number of days with fever. Assume unequal population variances. Use echinacea (group 1) minus placebo (group 2).   Claim    Find the test statistic. Round to two decimal places.  Find the -value. Round to four decimal places.  Circle your decision. Reject or Fail to reject .  State your conclusion about the claim in context.  Was a hypothesis test necessary to answer this claim? Why or why not?    "
+},
+{
+  "id": "two-means-a2-captopril",
+  "level": "2",
+  "url": "quiz-inference-two-means-att-2.html#two-means-a2-captopril",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Captopril is a drug designed to lower systolic blood pressure. Each subject’s systolic blood pressure was measured before and after the drug was taken. The readings are given in mm Hg.  At , is there sufficient evidence to support the claim that captopril lowers systolic blood pressure? Assume that systolic blood pressures are normally distributed. For each subject, use .           Subject 1 2 3 4 5 6    Before (mm Hg) 116 141 137 139 102 148    After (mm Hg) 110 106 85 95 82 82     Claim    Find the critical value or values. Round to two decimal places.   Mark the critical value or values on the axis and shade the rejection region.   Unshaded t curve centered at zero. The horizontal axis is labeled at each integer from minus four to four.    Find the test statistic. Round to two decimal places.  Circle your decision. Reject or Fail to reject .  State your conclusion about the claim in context.    "
+},
+{
+  "id": "quiz-inference-more-than-two-means-att-1",
+  "level": "1",
+  "url": "quiz-inference-more-than-two-means-att-1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Inference for More than Two Means Attempt 1",
+  "body": " Quiz: Inference for More than Two Means Attempt 1   Name:   Let be the number of groups and the total number of observations.     Source df SS MS  -value    Group       Error (Residuals)      Total     data = c(data1,data2,data3,...) group = factor(c(rep(\"Group1\", length(data1)), rep(\"Group2\", length(data2)), rep(\"Group3\", length(data3)),...)) summary(aov(data~group))       Complete the empty cells in the ANOVA summary table.         Source S.S. d.f. M.S. -value  Group 3.556  Error 1260 35  Total 39         (4 points) Trinidad, Tara, and Max compare three formulas in a nutritional experiment with laboratory rats. Each rat receives one formula. The students weigh each rat before and after the experiment and record its net weight gain in grams. They want to test whether the three formulas result in the same mean weight gain.   Formula A Formula B Formula C  30 63 35  35 32 63  64 36 27  25 62 63  45 50 47  33 56 57  46 22 63   Use a significance level of to test the student's claim.     "
+},
+{
+  "id": "quiz-inference-more-than-two-means-att-1-summary",
+  "level": "2",
+  "url": "quiz-inference-more-than-two-means-att-1.html#quiz-inference-more-than-two-means-att-1-summary",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Complete the empty cells in the ANOVA summary table.         Source S.S. d.f. M.S. -value  Group 3.556  Error 1260 35  Total 39    "
+},
+{
+  "id": "quiz-inference-more-than-two-means-att-1-formulas",
+  "level": "2",
+  "url": "quiz-inference-more-than-two-means-att-1.html#quiz-inference-more-than-two-means-att-1-formulas",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  (4 points) Trinidad, Tara, and Max compare three formulas in a nutritional experiment with laboratory rats. Each rat receives one formula. The students weigh each rat before and after the experiment and record its net weight gain in grams. They want to test whether the three formulas result in the same mean weight gain.   Formula A Formula B Formula C  30 63 35  35 32 63  64 36 27  25 62 63  45 50 47  33 56 57  46 22 63   Use a significance level of to test the student's claim.   "
+},
+{
+  "id": "quiz-inference-more-than-two-means-att-2",
+  "level": "1",
+  "url": "quiz-inference-more-than-two-means-att-2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 132B Quiz: Inference for More than Two Means (Attempt 2)",
+  "body": " MATH 132B Quiz: Inference for More than Two Means (Attempt 2)   Name:  For both questions, assume independent random samples from normal populations with equal variances.       (1 point) Complete the empty cells in the ANOVA summary table.         Source S.S. d.f. M.S. -value  Group 1.374  Error 4214 98  Total 46        (4 points) Latasha, Ben, and Kosumi compare three formulas in a nutritional experiment with laboratory rats. Each rat receives one formula. The students weigh each rat before and after the experiment and record its net weight gain in grams. They want to test whether the three formulas result in the same mean weight gain.   Formula A Formula B Formula C  58 32 42  20 54 46  60 49 30  47 58 61  18 65 64  30 39 63  20 25  47   Use a significance level of . Select the students' claim.   At least one of the population means is different.    Use the following hypotheses to complete the empty cells in the ANOVA table.   At least one of the population means is different.         Source df SS MS -value  Group  Error   Select your decision.  Reject .  Fail to reject .       "
+},
+{
+  "id": "quiz-inference-more-than-two-means-att-2-summary",
+  "level": "2",
+  "url": "quiz-inference-more-than-two-means-att-2.html#quiz-inference-more-than-two-means-att-2-summary",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  (1 point) Complete the empty cells in the ANOVA summary table.         Source S.S. d.f. M.S. -value  Group 1.374  Error 4214 98  Total 46    "
+},
+{
+  "id": "quiz-inference-more-than-two-means-att-2-formulas",
+  "level": "2",
+  "url": "quiz-inference-more-than-two-means-att-2.html#quiz-inference-more-than-two-means-att-2-formulas",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  (4 points) Latasha, Ben, and Kosumi compare three formulas in a nutritional experiment with laboratory rats. Each rat receives one formula. The students weigh each rat before and after the experiment and record its net weight gain in grams. They want to test whether the three formulas result in the same mean weight gain.   Formula A Formula B Formula C  58 32 42  20 54 46  60 49 30  47 58 61  18 65 64  30 39 63  20 25  47   Use a significance level of . Select the students' claim.   At least one of the population means is different.    Use the following hypotheses to complete the empty cells in the ANOVA table.   At least one of the population means is different.         Source df SS MS -value  Group  Error   Select your decision.  Reject .  Fail to reject .     "
+},
+{
   "id": "sec-quiz-basics-of-voting",
   "level": "1",
   "url": "sec-quiz-basics-of-voting.html",

@@ -1,0 +1,19 @@
+WARNING : Using CLI version 2.58.0 but project's `requirements.txt`
+WARNING : is configured to use 2.51.0. Consider either installing
+WARNING : CLI version 2.51.0 or running `pretext update-project`
+WARNING : to update `requirements.txt` and other managed files to match 2.58.0.
+INFO    : Since no target was supplied, we will use "course".
+
+INFO    : Building target course
+INFO    : XSL conversion of /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx by /home/cservant/.ptx/2.58.0/core/xsl/utilities/pretext-enhanced-source.xsl
+ERROR   : Error loading /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/quizzes/math 124/quiz-probability-att-1.ptx: Error reading file '/home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/quizzes/math 124/quiz-probability-att-1.ptx': failed to load "/home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/quizzes/math 124/quiz-probability-att-1.ptx": No such file or directory
+ERROR   : Error assembling source file: Error reading file '/home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/quizzes/math 124/quiz-probability-att-1.ptx': failed to load "/home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/quizzes/math 124/quiz-probability-att-1.ptx": No such file or directory
+FATAL   : XML syntax for source file is invalid
+INFO    : ------------------------
+exit    : Failed to build without errors.  Exiting...
+INFO    : 
+----------------------------------------------------
+INFO    : While running pretext, the following errors occurred:
+
+INFO    : (see log messages above or in the 'logs' folder for more information)
+INFO    : ----------------------------------------------------

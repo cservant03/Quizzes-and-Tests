@@ -1,0 +1,119 @@
+
+<worksheet>
+  <title>Quiz: Probability Attempt 1</title>
+  <introduction>
+    <p>Name: <fillin characters="45"/>
+    </p>
+
+    <assemblage>
+        <p>
+            <ul>
+            <li>
+                <p>
+                <m>P(E)=\dfrac{\text{number of outcomes in }E}{\text{total number of outcomes in }S}</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                <m>P(A^c)=1-P(A)</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                <m>P(A\text{ or }B)=P(A)+P(B)-P(A\text{ and }B)</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                If <m>A</m> and <m>B</m> are mutually exclusive, <m>P(A\text{ or }B)=P(A)+P(B)</m>.
+                </p>
+            </li>
+            <li>
+                <p>
+                <m>P(B\mid A)=\dfrac{P(A\cap B)}{P(A)}</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                <m>P(A\text{ and }B)=P(A)\cdot P(B\mid A)</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                If <m>A</m> and <m>B</m> are independent, <m>P(A\text{ and }B)=P(A)\cdot P(B)</m>.
+                </p>
+            </li>
+            </ul>
+        </p>
+    </assemblage>
+  </introduction>
+
+  <page>
+    <exercise workspace = "2in">
+        <statement>
+            <p>Give an example of an event that has a probability of <m>\dfrac{1}{2}</m> and explain what a probability of <m>\dfrac{1}{2}</m> means.</p>
+        </statement>
+    </exercise>
+
+    <exercise workspace = "2in">
+        <statement>
+            <p>A student has 6 blue socks and 8 black socks in a drawer. If the student pulls one out at random, they determine the probability of getting a blue sock is <m>\dfrac{6}{8}</m>. Did the student correctly determine the probability? Clearly explain your answer using complete sentences.</p>
+        </statement>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise workspace = "2in">
+        <statement>
+            <p>A die is rolled twice. What is the probability of showing a 3 on the first roll and an even number on the second roll?</p>
+        </statement>
+    </exercise>
+    
+    <exercise workspace="3in">
+        <statement>
+            <p>
+            A test was given to a group of students. The grades and gender are
+            summarized below.
+            </p>
+
+            <tabular halign="center" top="minor" bottom="minor"
+                    left="minor" right="minor" row-headers="yes">
+            <row header="yes">
+                <cell/>
+                <cell>A</cell>
+                <cell>B</cell>
+                <cell>C</cell>
+                <cell>Total</cell>
+            </row>
+            <row>
+                <cell>Male</cell>
+                <cell>8</cell>
+                <cell>19</cell>
+                <cell>4</cell>
+                <cell>31</cell>
+            </row>
+            <row>
+                <cell>Female</cell>
+                <cell>9</cell>
+                <cell>10</cell>
+                <cell>14</cell>
+                <cell>33</cell>
+            </row>
+            <row>
+                <cell>Total</cell>
+                <cell>17</cell>
+                <cell>29</cell>
+                <cell>18</cell>
+                <cell>64</cell>
+            </row>
+            </tabular>
+
+            <p>
+            If one student is chosen at random from those who took the test,
+            find the probability that the student was female given that
+            they received a B.
+            </p>
+        </statement>
+        </exercise>
+  </page>
+</worksheet>
