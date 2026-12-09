@@ -2734,34 +2734,79 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Quiz: Presenting Data Graphically Attempt 2",
-  "body": " Quiz: Presenting Data Graphically Attempt 2   Name:      A restaurant recorded how many tacos were included in each order for a single day. This data is summarized in the histogram below.   Histogram showing frequencies of orders by number of tacos.     How many orders were placed on this day?    How many times did an order contain at least 6 tacos?      Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data?    What is that spread?    What quarter has the largest spread of data?    What is that spread?    Find the interquartile range (IQR).      Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.   Histogram showing frequencies of sugar amounts in organic snacks.     What is the most frequent amount of sugar for this data set?    What is the frequency of the most frequent amount of sugar?    "
+  "body": " Quiz: Presenting Data Graphically Attempt 2   Name:       Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data?    What is that spread?    What quarter has the largest spread of data?    What is that spread?    Find the interquartile range (IQR).        A restaurant recorded how many tacos were included in each order for a single day. This data is summarized in the histogram below.   Histogram showing frequencies of orders by number of tacos.     How many orders were placed on this day?    How many times did an order contain at least 6 tacos?      Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.   Histogram showing frequencies of sugar amounts in organic snacks.     What is the most frequent amount of sugar for this data set?    What is the frequency of the most frequent amount of sugar?     "
 },
 {
-  "id": "lib-art-quizzes-43-3",
+  "id": "lib-art-quizzes-43-3-1",
   "level": "2",
-  "url": "lib-art-quizzes-43.html#lib-art-quizzes-43-3",
+  "url": "lib-art-quizzes-43.html#lib-art-quizzes-43-3-1",
   "type": "Worksheet Exercise",
   "number": "1",
-  "title": "",
-  "body": "  A restaurant recorded how many tacos were included in each order for a single day. This data is summarized in the histogram below.   Histogram showing frequencies of orders by number of tacos.     How many orders were placed on this day?    How many times did an order contain at least 6 tacos?   "
-},
-{
-  "id": "lib-art-quizzes-43-4",
-  "level": "2",
-  "url": "lib-art-quizzes-43.html#lib-art-quizzes-43-4",
-  "type": "Worksheet Exercise",
-  "number": "2",
   "title": "",
   "body": "  Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data?    What is that spread?    What quarter has the largest spread of data?    What is that spread?    Find the interquartile range (IQR).   "
 },
 {
-  "id": "lib-art-quizzes-43-5",
+  "id": "lib-art-quizzes-43-4-1",
   "level": "2",
-  "url": "lib-art-quizzes-43.html#lib-art-quizzes-43-5",
+  "url": "lib-art-quizzes-43.html#lib-art-quizzes-43-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A restaurant recorded how many tacos were included in each order for a single day. This data is summarized in the histogram below.   Histogram showing frequencies of orders by number of tacos.     How many orders were placed on this day?    How many times did an order contain at least 6 tacos?   "
+},
+{
+  "id": "lib-art-quizzes-43-4-2",
+  "level": "2",
+  "url": "lib-art-quizzes-43.html#lib-art-quizzes-43-4-2",
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
   "body": "  Data was collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below.   Histogram showing frequencies of sugar amounts in organic snacks.     What is the most frequent amount of sugar for this data set?    What is the frequency of the most frequent amount of sugar?   "
+},
+{
+  "id": "lib-art-quizzes-44",
+  "level": "1",
+  "url": "lib-art-quizzes-44.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Probability Attempt 1",
+  "body": " Quiz: Probability Attempt 1   Name:                      If and are mutually exclusive, .              If and are independent, .          Give an example of an event that has a probability of and explain what a probability of means.      A student has 6 blue socks and 8 black socks in a drawer. If the student pulls one out at random, they determine the probability of getting a blue sock is . Did the student correctly determine the probability? Clearly explain your answer using complete sentences.        A die is rolled twice. What is the probability of showing a 3 on the first roll and an even number on the second roll?      A test was given to a group of students. The grades and gender are summarized below.     A  B  C  Total    Male  8  19  4  31    Female  9  10  14  33    Total  17  29  18  64    If one student is chosen at random from those who took the test, find the probability that the student was female given that they received a B.     "
+},
+{
+  "id": "lib-art-quizzes-44-3-1",
+  "level": "2",
+  "url": "lib-art-quizzes-44.html#lib-art-quizzes-44-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Give an example of an event that has a probability of and explain what a probability of means.   "
+},
+{
+  "id": "lib-art-quizzes-44-3-2",
+  "level": "2",
+  "url": "lib-art-quizzes-44.html#lib-art-quizzes-44-3-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A student has 6 blue socks and 8 black socks in a drawer. If the student pulls one out at random, they determine the probability of getting a blue sock is . Did the student correctly determine the probability? Clearly explain your answer using complete sentences.   "
+},
+{
+  "id": "lib-art-quizzes-44-4-1",
+  "level": "2",
+  "url": "lib-art-quizzes-44.html#lib-art-quizzes-44-4-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A die is rolled twice. What is the probability of showing a 3 on the first roll and an even number on the second roll?   "
+},
+{
+  "id": "lib-art-quizzes-44-4-2",
+  "level": "2",
+  "url": "lib-art-quizzes-44.html#lib-art-quizzes-44-4-2",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A test was given to a group of students. The grades and gender are summarized below.     A  B  C  Total    Male  8  19  4  31    Female  9  10  14  33    Total  17  29  18  64    If one student is chosen at random from those who took the test, find the probability that the student was female given that they received a B.   "
 }
 ]
 
