@@ -2662,7 +2662,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Quiz: Measuring Data Attempt 2",
-  "body": " Quiz: Measuring Data Attempt 2   Name:              Amina has surveyed their 25 classmates about the number of cars in their household and received the following frequency table:    Number of Cars  Frequency  Cumulative Frequency    0  7  7    1  4  11    2  3  14    3  3  17    4  2  19    5  3  22    6  3  25    Total  25       Find the mean. Round to two decimal places.    Find the median. Round to one decimal place.    Find the mode(s). Enter DNE if there are no modes.      Consider the following data values. These are all data values, not a frequency table. Data: 2, 4, 15, 17, 21, 23, 27, 40, 46, 47, 81, 91, 99.    What is the sample standard deviation? Round to two decimal places.    Give the five-number summary for the data.      Consider the data set: 4, 2, 9, 5, 3, 1, 1, 7, 6.    Find the average (mean).    Find the median.    "
+  "body": " Quiz: Measuring Data Attempt 2   Name:      Amina has surveyed their 25 classmates about the number of cars in their household and received the following frequency table:    Number of Cars  Frequency    0  7    1  4    2  3    3  3    4  2    5  3    6  3      Find the mean. Round to two decimal places.    Find the median. Round to one decimal place.    Find the mode(s). Enter DNE if there are no modes.      Consider the following data values. These are all data values, not a frequency table. Data: 2, 4, 15, 17, 21, 23, 27, 40, 46, 47, 81, 91, 99.    What is the sample standard deviation? Round to two decimal places.    Give the five-number summary for the data.      Consider the data set: 4, 2, 9, 5, 3, 1, 1, 7, 6.    Find the average (mean).    Find the median.    "
 },
 {
   "id": "lib-art-quizzes-41-3",
@@ -2671,7 +2671,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  Amina has surveyed their 25 classmates about the number of cars in their household and received the following frequency table:    Number of Cars  Frequency  Cumulative Frequency    0  7  7    1  4  11    2  3  14    3  3  17    4  2  19    5  3  22    6  3  25    Total  25       Find the mean. Round to two decimal places.    Find the median. Round to one decimal place.    Find the mode(s). Enter DNE if there are no modes.   "
+  "body": "  Amina has surveyed their 25 classmates about the number of cars in their household and received the following frequency table:    Number of Cars  Frequency    0  7    1  4    2  3    3  3    4  2    5  3    6  3      Find the mean. Round to two decimal places.    Find the median. Round to one decimal place.    Find the mode(s). Enter DNE if there are no modes.   "
 },
 {
   "id": "lib-art-quizzes-41-4",
