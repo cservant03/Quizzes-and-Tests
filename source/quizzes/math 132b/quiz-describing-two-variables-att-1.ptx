@@ -1,0 +1,79 @@
+<worksheet xml:id="quiz-describing-two-variables-att-1" margin="0.65in">
+  <title>Quiz: Describing Two Variables — Attempt 1</title>
+  <introduction>
+    <p>MATH 132B · Name:</p>
+  </introduction>
+  <page>
+    <!-- Describing Two Variables question bank, Form 1, Question 1. -->
+    <exercise xml:id="quiz-describing-two-variables-att-1-compare">
+      <statement>
+        <p>The scatterplots show two sets of bivariate data with the same response variable, <m>y</m>. The first compares <m>x</m> and <m>y</m>. The second compares <m>w</m> and <m>y</m>.</p>
+        <sidebyside widths="49% 48%" margins="0% 0%" valign="middle">
+          <image source="describing-two-variables/compare-scatterplots.png">
+            <shortdescription>Side-by-side plots on the same scale. For horizontal values below −2, y ranges from about −4.3 to 3.4 in the first plot and −4.5 to −0.7 in the second. Between 0 and 2 horizontally, y ranges from about −4.5 to 4.4 in the first and −0.5 to 3 in the second.</shortdescription>
+          </image>
+          <stack>
+            <p>Which explanatory variable has a stronger relationship with the response variable <m>y</m>?</p>
+            <p>
+              <ol marker="(A)">
+                <li>The first variable (<m>x</m>) has a stronger relationship with <m>y</m>.</li>
+                <li>The second variable (<m>w</m>) has a stronger relationship with <m>y</m>.</li>
+              </ol>
+            </p>
+          </stack>
+        </sidebyside>
+      </statement>
+    </exercise>
+    <!-- Describing Two Variables question bank, Form 1, Question 6. -->
+    <exercise xml:id="quiz-describing-two-variables-att-1-negative-correlation">
+      <statement>
+        <p>If the correlation coefficient is negative, which statement must be true?</p>
+        <p>
+          <ol marker="(A)" cols="2">
+            <li>There is no correlation between the variables.</li>
+            <li>The trend line can be used for prediction.</li>
+            <li>The calculation was done wrong.</li>
+            <li>The slope of the trend line is negative.</li>
+            <li>The slope of the trend line is positive.</li>
+            <li>There is a strong correlation between the variables.</li>
+          </ol>
+        </p>
+      </statement>
+    </exercise>
+    <!-- Describing Two Variables question bank, Form 1, Question 10. -->
+    <exercise xml:id="quiz-describing-two-variables-att-1-exam-scores">
+      <introduction>
+        <p>Students are exploring the relationship between scores on the midterm exam and final exam in their math course. The table shows scores reported by their classmates.</p>
+      </introduction>
+      <task>
+        <p>Create a scatterplot to visualize the data.</p>
+        <sidebyside widths="41% 48%" margins="2% 2%" valign="middle">
+          <tabular halign="center">
+            <row header="yes" bottom="minor"><cell>Midterm Grade</cell><cell>Final Grade</cell></row>
+            <row><cell>83</cell><cell>88</cell></row>
+            <row><cell>73</cell><cell>77</cell></row>
+            <row><cell>75</cell><cell>70</cell></row>
+            <row><cell>92</cell><cell>89</cell></row>
+            <row><cell>97</cell><cell>96</cell></row>
+          </tabular>
+          <image source="describing-two-variables/exam-score-grid.png">
+            <shortdescription>Empty scatterplot grid with midterm grade on the horizontal axis and final grade on the vertical axis. Both axes run from 68 to 100 in one-point grid steps.</shortdescription>
+          </image>
+        </sidebyside>
+      </task>
+      <task>
+        <p>Compute the correlation between a student’s midterm grade and final grade. <m>r=</m></p>
+      </task>
+      <task>
+        <p>Based on the scatterplot and the correlation, what kind of linear relationship, if any, is there between a student’s midterm grade and final grade?</p>
+        <p>
+          <ol marker="(A)">
+            <li>Negative linear relationship</li>
+            <li>Practically no linear relationship</li>
+            <li>Positive linear relationship</li>
+          </ol>
+        </p>
+      </task>
+    </exercise>
+  </page>
+</worksheet>

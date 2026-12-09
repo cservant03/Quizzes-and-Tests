@@ -53,6 +53,12 @@
 
       <xi:include href="./quizzes/math 132b/quiz-inference-for-one-mean-att-1.ptx"/>
       <xi:include href="./quizzes/math 132b/quiz-inference-for-one-mean-att-2.ptx"/>
+
+      <xi:include href="./quizzes/math 132b/quiz-inference-two-means-att-1.ptx"/>
+      <xi:include href="./quizzes/math 132b/quiz-inference-two-means-att-2.ptx"/>
+
+      <xi:include href="./quizzes/math 132b/quiz-inference-more-than-two-means-att-1.ptx"/>
+      <xi:include href="./quizzes/math 132b/quiz-inference-more-than-two-means-att-2.ptx"/>
     </chapter>
 
     <chapter xml:id="lib-art-quizzes">

@@ -24,3 +24,8 @@ a.mathjax-link {
 .printout {
   --font-headings: var(--font-print);
 }
+
+#quiz-inference-more-than-two-means-att-1-summary table td:empty {
+    height: 0.6in;
+    min-width: 1in;
+}

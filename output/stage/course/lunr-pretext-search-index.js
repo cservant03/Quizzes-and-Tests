@@ -2518,7 +2518,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Quiz: Measuring Data Attempt 1",
-  "body": " Quiz: Measuring Data Attempt 1   Name:              Every year, the students at a school are given a musical aptitude test that rates them from 0 (no musical aptitude) to 5 (high musical aptitude). This year's results were:    Aptitude Score  0  1  2  3  4  5    Frequency  1  6  6  6  1  4      Find the average (mean) aptitude score.    Find the median aptitude score.      A sample was done, collecting the data below. Calculate the standard deviation, to one decimal place. Data: 2, 9, 6, 1, 12.      Find the five-number summary for the following data. Use the Locator\/Percentile method, not your calculator. Data: 20, 21, 35, 44, 50, 53, 64, 65, 84, 88, 89.    "
+  "body": " Quiz: Measuring Data Attempt 1   Name:     Every year, the students at a school are given a musical aptitude test that rates them from 0 (no musical aptitude) to 5 (high musical aptitude). This year's results were:    Aptitude Score  0  1  2  3  4  5    Frequency  1  6  6  6  1  4      Find the average (mean) aptitude score.    Find the median aptitude score.      A sample was done, collecting the data below. Calculate the standard deviation, to one decimal place.  Data: 2, 9, 6, 1, 12.      Find the five-number summary for the following data.  Data: 20, 21, 35, 44, 50, 53, 64, 65, 84, 88, 89.    "
 },
 {
   "id": "lib-art-quizzes-40-3",
@@ -2536,7 +2536,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  A sample was done, collecting the data below. Calculate the standard deviation, to one decimal place. Data: 2, 9, 6, 1, 12.   "
+  "body": "  A sample was done, collecting the data below. Calculate the standard deviation, to one decimal place.  Data: 2, 9, 6, 1, 12.   "
 },
 {
   "id": "lib-art-quizzes-40-5",
@@ -2545,7 +2545,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
-  "body": "  Find the five-number summary for the following data. Use the Locator\/Percentile method, not your calculator. Data: 20, 21, 35, 44, 50, 53, 64, 65, 84, 88, 89.   "
+  "body": "  Find the five-number summary for the following data.  Data: 20, 21, 35, 44, 50, 53, 64, 65, 84, 88, 89.   "
 },
 {
   "id": "lib-art-quizzes-41",
@@ -2590,7 +2590,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Quiz: Presenting Data Graphically Attempt 1",
-  "body": " Quiz: Presenting Data Graphically Attempt 1   Name:      The graph below shows the number of visits to the nurse’s office by students in Ms. Rose’s class during the current school year.   Bar graph showing the number of students by number of visits to the nurse’s office.     How many students are represented on this graph?    How many students visited the nurse’s office less than 3 times during this school year?      Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data?    What is that spread?    What quarter has the largest spread of data?    What is that spread?    Find the interquartile range (IQR).      Data were collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below. Which statement best describes the meaning of one of the bars in the histogram?   Histogram of sugar amounts in organic snacks.      14 snacks have about 74 mg of sugar.    74 snacks have 14 mg of sugar.    74 snacks have between 72 and 76 mg of sugar.    The largest number of snacks have 14 mg of sugar.    None of these.       "
+  "body": " Quiz: Presenting Data Graphically Attempt 1   Name:      Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data? What is that spread?    What quarter has the largest spread of data? What is that spread?    Find the interquartile range (IQR).      The graph below shows the number of visits to the nurse's office by students in Ms. Rose's class during the current school year.   Bar graph showing the number of students by number of visits to the nurse's office.     How many students are represented on this graph?    How many students visited the nurse's office less than 3 times during this school year?      Data were collected for a sample of organic snacks. The amount of sugar (in mg) in each snack is summarized in the histogram below. Which statement best describes the meaning of one of the bars in the histogram?   Histogram of sugar amounts in organic snacks.      14 snacks have about 74 mg of sugar.    74 snacks have 14 mg of sugar.    74 snacks have between 72 and 76 mg of sugar.    The largest number of snacks have 14 mg of sugar.    None of these.       "
 },
 {
   "id": "lib-art-quizzes-42-3",
@@ -2599,7 +2599,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  The graph below shows the number of visits to the nurse’s office by students in Ms. Rose’s class during the current school year.   Bar graph showing the number of students by number of visits to the nurse’s office.     How many students are represented on this graph?    How many students visited the nurse’s office less than 3 times during this school year?   "
+  "body": "  Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data? What is that spread?    What quarter has the largest spread of data? What is that spread?    Find the interquartile range (IQR).   "
 },
 {
   "id": "lib-art-quizzes-42-4",
@@ -2608,7 +2608,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Consider the boxplot below.   A horizontal boxplot with labeled whisker endpoints, quartiles, and median.     What quarter has the smallest spread of data?    What is that spread?    What quarter has the largest spread of data?    What is that spread?    Find the interquartile range (IQR).   "
+  "body": "  The graph below shows the number of visits to the nurse's office by students in Ms. Rose's class during the current school year.   Bar graph showing the number of students by number of visits to the nurse's office.     How many students are represented on this graph?    How many students visited the nurse's office less than 3 times during this school year?   "
 },
 {
   "id": "lib-art-quizzes-42-5",

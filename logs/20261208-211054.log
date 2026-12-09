@@ -1,12 +1,12 @@
-WARNING : Using CLI version 2.56.2 but project's `requirements.txt`
+WARNING : Using CLI version 2.58.0 but project's `requirements.txt`
 WARNING : is configured to use 2.51.0. Consider either installing
 WARNING : CLI version 2.51.0 or running `pretext update-project`
-WARNING : to update `requirements.txt` and other managed files to match 2.56.2.
+WARNING : to update `requirements.txt` and other managed files to match 2.58.0.
 INFO    : Since no target was supplied, we will use "course".
 
 INFO    : Building target course
-INFO    : XSL conversion of /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx by /home/cservant/.ptx/2.56.2/core/xsl/utilities/pretext-enhanced-source.xsl
-INFO    : successful application of /home/cservant/.ptx/2.56.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx by /home/cservant/.ptx/2.58.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/cservant/.ptx/2.58.0/core/xsl/utilities/pretext-enhanced-source.xsl
 INFO    : discovering source file's directory name: /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source
 INFO    : verifying and expanding input directory: /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/../assets
 INFO    : input directory expanded to absolute path: /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/assets
@@ -14,25 +14,27 @@ INFO    : Generating any needed assets.
 INFO    : Finished generating assets.
 
 INFO    : Preparing to build into /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/output/course.
-INFO    : XSL conversion of /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx by /home/cservant/.ptx/2.56.2/core/xsl/utilities/report-publisher-variables.xsl
-INFO    : successful application of /home/cservant/.ptx/2.56.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : XSL conversion of /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx by /home/cservant/.ptx/2.58.0/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : successful application of /home/cservant/.ptx/2.58.0/core/xsl/utilities/report-publisher-variables.xsl
 INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
-INFO    : Runestone Services via online CDN query: version 8.4.4
-INFO    : Downloading Runestone Services, version 8.4.4
+INFO    : Runestone Services via online CDN query: version 8.4.5
+INFO    : Downloading Runestone Services, version 8.4.5
 INFO    : Extracting Runestone Services from archive file
 INFO    : Building custom css theme: theme-salem
-INFO    : converting /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx to HTML in /tmp/ptx-9k2cayog
-INFO    : XSL conversion of /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx by /home/cservant/.ptx/2.56.2/core/xsl/pretext-html.xsl
+INFO    : converting /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx to HTML in /tmp/ptx-ecrzvd8h
+INFO    : XSL conversion of /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx by /home/cservant/.ptx/2.58.0/core/xsl/pretext-html.xsl
 INFO    : messages from the log for XSL processing (prefaced with a *):
 INFO    : * PTX:INFO:   checking all deprecated elements.
-WARNING : * PTX:DEPRECATE: (2026-05-11) the "me" and "men" elements have been deprecated.  The replacement is an "md" with no "mrow" children, and numbering is controlled by the "@number" attribute, or a global setting in "docinfo". (3 times)
+WARNING : * PTX:DEPRECATE: (2026-05-11) the "me" and "men" elements have been deprecated.  The replacement is an "md" with no "mrow" children, and numbering is controlled by the "@number" attribute, or a global setting in "docinfo". (6 times)
 INFO    : *              located at: pretext/book/chapter/worksheet/page/exercise/introduction/p/me
 INFO    : *              located within: "Quiz: Describing Numerical Data Attempt 1" (title)
 INFO    : *              located within: "Quiz: Describing Numerical Data Attempt 2" (title)
+INFO    : *              located at: pretext/book/chapter/worksheet/introduction/assemblage/p/me
+INFO    : *              located within: "Paired and Two-Sample t Tests" (title)
 INFO    : *              located at: pretext/book/chapter/worksheet/exercise/statement/me
 INFO    : *              located within: "Quiz: Scheduling Attempt 2" (title)
 INFO    : * --------------
-WARNING : * PTX:DEPRECATE: (2026-08-20) an "ol" is no longer a child of an "exercise" "statement"; a list belongs inside a "p".  We will wrap it for you, and lettered exercise parts will letter as before.  Please convert: structure true parts with "task", letter a plain list with marker="(a)", or consider an "exercisegroup" and its cols attribute for a compact multi-column layout (58 times)
+WARNING : * PTX:DEPRECATE: (2026-08-20) an "ol" is no longer a child of an "exercise" "statement"; a list belongs inside a "p".  We will wrap it for you, and lettered exercise parts will letter as before.  Please convert: structure true parts with "task", letter a plain list with marker="(a)", or consider an "exercisegroup" and its cols attribute for a compact multi-column layout (62 times)
 INFO    : *              located at: pretext/book/chapter/worksheet/exercise/statement/ol
 INFO    : *              located within: "ex-quiz-basic-probabilities-strep-test" (xml:id)
 INFO    : *              located within: "ex-quiz-basic-probabilities-att-2-class-grades" (xml:id)
@@ -70,6 +72,11 @@ INFO    : *              located within: "ex-quiz-sampling-phat-att-2-probabilit
 INFO    : *              located within: "ex-quiz-sampling-phat-att-3-model" (xml:id)
 INFO    : *              located within: "ex-quiz-sampling-phat-att-3-probabilities" (xml:id)
 INFO    : *              located within: "ex-quiz-sampling-phat-att-3-sample-size" (xml:id)
+INFO    : *              located at: pretext/book/chapter/worksheet/page/exercise/statement/ol
+INFO    : *              located within: "two-means-a1-dde" (xml:id)
+INFO    : *              located within: "two-means-a1-croup" (xml:id)
+INFO    : *              located within: "two-means-a2-echinacea" (xml:id)
+INFO    : *              located within: "two-means-a2-captopril" (xml:id)
 INFO    : *              located within: "ex-quiz-basics-of-voting-majority" (xml:id)
 INFO    : *              located within: "ex-quiz-basics-of-voting-condorcet" (xml:id)
 INFO    : *              located within: "ex-quiz-basics-of-voting-monotonicity" (xml:id)
@@ -92,9 +99,9 @@ INFO    : *              located within: "ex-quiz-apportionment-att-2-representa
 INFO    : *              located within: "ex-quiz-apportionment-att-3-exact-allocation" (xml:id)
 INFO    : *              located within: "ex-quiz-apportionment-att-3-districting-plans" (xml:id)
 INFO    : *              located within: "ex-quiz-quota-app-att-1-candy" (xml:id)
-INFO    : successful application of /home/cservant/.ptx/2.56.2/core/xsl/pretext-html.xsl
-INFO    : Removing temporary directory /tmp/ptx-9k2cayog
-INFO    : Removing temporary directory /tmp/ptx-rbcgzpqp
+INFO    : successful application of /home/cservant/.ptx/2.58.0/core/xsl/pretext-html.xsl
+INFO    : Removing temporary directory /tmp/ptx-ecrzvd8h
+INFO    : Removing temporary directory /tmp/ptx-uyue06_o
 INFO    : 
 Finished build for target course. Run `pretext view course` to see the results.
 

@@ -1,0 +1,70 @@
+<worksheet xml:id="quiz-inference-more-than-two-means-att-2">
+  <title>MATH 132B Quiz: Inference for More than Two Means (Attempt 2)</title>
+  <introduction>
+    <p>Name:</p>
+    <p>For both questions, assume independent random samples from normal populations with equal variances.</p>
+  </introduction>
+  <page>
+    <!-- Question bank: Form 3, Question 6. -->
+    <exercise xml:id="quiz-inference-more-than-two-means-att-2-summary">
+      <statement>
+        <p>(1 point) Complete the empty cells in the ANOVA summary table.</p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor" row-headers="yes">
+          <col width="13%" halign="left"/>
+          <col width="15%"/>
+          <col width="9%"/>
+          <col width="15%"/>
+          <col width="12%"/>
+          <col width="14%"/>
+          <row header="yes"><cell><p>Source</p></cell><cell><p>S.S.</p></cell><cell><p>d.f.</p></cell><cell><p>M.S.</p></cell><cell><p><m>F</m></p></cell><cell><p><m>p</m>-value</p></cell></row>
+          <row><cell>Group</cell><cell/><cell/><cell/><cell>1.374</cell><cell/></row>
+          <row><cell>Error</cell><cell>4214</cell><cell/><cell>98</cell><cell><mdash/></cell><cell><mdash/></cell></row>
+          <row><cell>Total</cell><cell/><cell>46</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+    <!-- Question bank: Form 3, Question 9. -->
+    <exercise xml:id="quiz-inference-more-than-two-means-att-2-formulas">
+      <statement>
+        <p>(4 points) Latasha, Ben, and Kosumi compare three formulas in a nutritional experiment with laboratory rats. Each rat receives one formula. The students weigh each rat before and after the experiment and record its net weight gain in grams. They want to test whether the three formulas result in the same mean weight gain.</p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+          <row header="yes"><cell>Formula A</cell><cell>Formula B</cell><cell>Formula C</cell></row>
+          <row><cell>58</cell><cell>32</cell><cell>42</cell></row>
+          <row><cell>20</cell><cell>54</cell><cell>46</cell></row>
+          <row><cell>60</cell><cell>49</cell><cell>30</cell></row>
+          <row><cell>47</cell><cell>58</cell><cell>61</cell></row>
+          <row><cell>18</cell><cell>65</cell><cell>64</cell></row>
+          <row><cell>30</cell><cell>39</cell><cell>63</cell></row>
+          <row><cell><mdash/></cell><cell>20</cell><cell>25</cell></row>
+          <row><cell><mdash/></cell><cell><mdash/></cell><cell>47</cell></row>
+        </tabular>
+        <p>Use a significance level of <m>\alpha=0.1</m>. Select the students' claim.
+          <ul marker="circle">
+            <li><p><m>\mu_A=\mu_B=\mu_C</m></p></li>
+            <li><p>At least one of the population means is different.</p></li>
+          </ul>
+        </p>
+        <p>Use the following hypotheses to complete the empty cells in the ANOVA table.</p>
+        <p><m>H_0:\ \mu_A=\mu_B=\mu_C</m></p>
+        <p><m>H_a:</m> At least one of the population means is different.</p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor" row-headers="yes">
+          <col width="13%" halign="left"/>
+          <col width="9%"/>
+          <col width="15%"/>
+          <col width="15%"/>
+          <col width="12%"/>
+          <col width="14%"/>
+          <row header="yes"><cell><p>Source</p></cell><cell><p>df</p></cell><cell><p>SS</p></cell><cell><p>MS</p></cell><cell><p><m>F</m></p></cell><cell><p><m>p</m>-value</p></cell></row>
+          <row><cell>Group</cell><cell/><cell/><cell/><cell/><cell/></row>
+          <row><cell>Error</cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
+        </tabular>
+        <p>Select your decision.
+          <ul marker="circle" cols="2">
+            <li><p>Reject <m>H_0</m>.</p></li>
+            <li><p>Fail to reject <m>H_0</m>.</p></li>
+          </ul>
+        </p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

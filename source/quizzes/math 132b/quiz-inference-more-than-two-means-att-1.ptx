@@ -1,0 +1,78 @@
+<worksheet xml:id="quiz-inference-more-than-two-means-att-1">
+  <title>Quiz: Inference for More than Two Means Attempt 1</title>
+  <introduction>
+    <p>Name: <fillin characters="45"/></p>
+
+    <assemblage>
+      <p>Let <m>k</m> be the number of groups and <m>N</m> the total number of observations.</p>
+      <tabular halign="center" row-headers="yes" top="minor" bottom="minor" left="minor" right="minor">
+        <col halign="left"/><col/><col/><col/><col/><col/>
+        <row header="yes">
+          <cell>Source</cell><cell>df</cell><cell>SS</cell><cell>MS</cell>
+          <cell><m>F</m></cell><cell><m>p</m>-value</cell>
+        </row>
+        <row>
+          <cell>Group</cell><cell><m>k-1</m></cell><cell><m>S_G</m></cell>
+          <cell><m>\mathrm{MS}_G=\dfrac{S_G}{k-1}</m></cell>
+          <cell><m>F=\dfrac{\mathrm{MS}_G}{\mathrm{MS}_E}</m></cell>
+          <cell><m>P(X\ge F)</m></cell>
+        </row>
+        <row>
+          <cell>Error (Residuals)</cell><cell><m>N-k</m></cell><cell><m>S_E</m></cell>
+          <cell><m>\mathrm{MS}_E=\dfrac{S_E}{N-k}</m></cell>
+          <cell><mdash/></cell><cell><mdash/></cell>
+        </row>
+        <row>
+          <cell>Total</cell><cell><m>N-1</m></cell><cell><m>S_G+S_E</m></cell>
+          <cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell>
+        </row>
+      </tabular>
+      <program language="r">
+data = c(data1,data2,data3,...)
+
+group = factor(c(rep("Group1", length(data1)), rep("Group2", length(data2)), 
+rep("Group3", length(data3)),...))
+
+summary(aov(data~group))
+</program>
+    </assemblage>
+  </introduction>
+
+  <page>
+    <exercise xml:id="quiz-inference-more-than-two-means-att-1-summary">
+      <statement>
+        <p>Complete the empty cells in the ANOVA summary table.</p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor" row-headers="yes">
+          <col width="13%" halign="left"/>
+          <col width="15%"/>
+          <col width="9%"/>
+          <col width="15%"/>
+          <col width="12%"/>
+          <col width="14%"/>
+          <row header="yes"><cell><p>Source</p></cell><cell><p>S.S.</p></cell><cell><p>d.f.</p></cell><cell><p>M.S.</p></cell><cell><p><m>F</m></p></cell><cell><p><m>p</m>-value</p></cell></row>
+          <row><cell>Group</cell><cell/><cell/><cell/><cell>3.556</cell><cell/></row>
+          <row><cell>Error</cell><cell>1260</cell><cell/><cell>35</cell><cell><mdash/></cell><cell><mdash/></cell></row>
+          <row><cell>Total</cell><cell/><cell>39</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+  </page>
+  <page>
+    <exercise xml:id="quiz-inference-more-than-two-means-att-1-formulas">
+      <statement>
+        <p>(4 points) Trinidad, Tara, and Max compare three formulas in a nutritional experiment with laboratory rats. Each rat receives one formula. The students weigh each rat before and after the experiment and record its net weight gain in grams. They want to test whether the three formulas result in the same mean weight gain.</p>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+          <row header="yes"><cell>Formula A</cell><cell>Formula B</cell><cell>Formula C</cell></row>
+          <row><cell>30</cell><cell>63</cell><cell>35</cell></row>
+          <row><cell>35</cell><cell>32</cell><cell>63</cell></row>
+          <row><cell>64</cell><cell>36</cell><cell>27</cell></row>
+          <row><cell>25</cell><cell>62</cell><cell>63</cell></row>
+          <row><cell>45</cell><cell>50</cell><cell>47</cell></row>
+          <row><cell>33</cell><cell>56</cell><cell>57</cell></row>
+          <row><cell>46</cell><cell>22</cell><cell>63</cell></row>
+        </tabular>
+        <p>Use a significance level of <m>\alpha=0.03</m> to test the student's claim.</p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

@@ -1,0 +1,128 @@
+<worksheet xml:id="quiz-linear-regression-att-1">
+  <title>MATH 132B Quiz: Linear Regression (Attempt 1)</title>
+  <introduction>
+    <p>Name:</p>
+  </introduction>
+  <page>
+    <!-- MyOpenMath question bank, Form 1, Question 3. -->
+    <exercise xml:id="quiz-linear-regression-att-1-corn">
+      <introduction>
+        <p>Dr. Valehurst tests different fertilizer application rates to see how they relate to corn yield. For a random sample of plots, he records fertilizer application (<m>x</m>) in kilograms per acre and crop yield (<m>y</m>) in bushels per acre.</p>
+        <tabular halign="center">
+          <row header="yes" bottom="minor"><cell>Fertilizer (kg/acre)</cell><cell>Crop yield (bushels/acre)</cell></row>
+          <row><cell>86.8</cell><cell>319</cell></row>
+          <row><cell>92.3</cell><cell>318</cell></row>
+          <row><cell>96.4</cell><cell>322</cell></row>
+          <row><cell>104.3</cell><cell>334</cell></row>
+          <row><cell>109</cell><cell>364</cell></row>
+          <row><cell>109.8</cell><cell>344</cell></row>
+          <row><cell>126.3</cell><cell>365</cell></row>
+          <row><cell>128.6</cell><cell>393</cell></row>
+        </tabular>
+      </introduction>
+      <task>
+        <p>Calculate the correlation coefficient, <m>r</m>. Round to three decimal places.</p>
+      </task>
+      <task>
+        <p>What is the equation of the least-squares line? Round the slope and <m>y</m>-intercept to three decimal places.</p>
+      </task>
+      <task>
+        <p>Based on the linear regression model, what percentage of the variation in <m>y</m> is explained by the corresponding variation in <m>x</m>? Give your answer as a percent, rounded to one decimal place.</p>
+      </task>
+    </exercise>
+  </page>
+  <page>
+    <!-- MyOpenMath question bank, Form 1, Question 2. -->
+    <exercise xml:id="quiz-linear-regression-att-1-trees">
+      <introduction>
+        <p>Mariam, a researcher at Williams State Agricultural College, collected data on the trunk diameter and height of 10 black cherry trees. The trunk diameter, <m>x</m>, is measured in inches at 4.5 feet above the ground. The tree height, <m>y</m>, is measured in feet.</p>
+        <tabular halign="center">
+          <row header="yes" bottom="minor"><cell>Trunk diameter (inches)</cell><cell>Height (feet)</cell></row>
+          <row><cell>13.8</cell><cell>93</cell></row>
+          <row><cell>21.8</cell><cell>94</cell></row>
+          <row><cell>24.4</cell><cell>110</cell></row>
+          <row><cell>15.4</cell><cell>94</cell></row>
+          <row><cell>12.9</cell><cell>76</cell></row>
+          <row><cell>15.9</cell><cell>81</cell></row>
+          <row><cell>19.7</cell><cell>102</cell></row>
+          <row><cell>12.5</cell><cell>89</cell></row>
+          <row><cell>19.8</cell><cell>98</cell></row>
+          <row><cell>19.9</cell><cell>98</cell></row>
+        </tabular>
+      </introduction>
+      <task>
+        <p>Determine a linear model for the black cherry tree data. Round the slope and <m>y</m>-intercept to three decimal places.</p>
+      </task>
+      <task>
+        <p>Use the model to estimate the height, in feet, of a tree with a trunk diameter of <m>9.4</m> inches. Round to one decimal place.</p>
+      </task>
+      <task>
+        <p>Use the model to estimate the height, in feet, of a tree with a trunk diameter of <m>16.5</m> inches. Round to one decimal place.</p>
+      </task>
+      <task>
+        <p>Which height estimate from parts (b) and (c) is more reliable? Choose one.
+          <ol marker="A.">
+            <li><p>The estimate for the height of a tree with a trunk diameter of 9.4 inches is more reliable.</p></li>
+            <li><p>The estimate for the height of a tree with a trunk diameter of 16.5 inches is more reliable.</p></li>
+            <li><p>The estimates are equally reliable.</p></li>
+            <li><p>Neither estimate is reliable because the model is not a good predictor of tree height.</p></li>
+          </ol>
+        </p>
+      </task>
+      <task>
+        <p>Interpret the slope for a one-unit increase in the explanatory variable. Circle one choice in each pair.</p>
+        <p>For each [decrease / increase] of one [inch / foot] in [trunk diameter / height], we expect a [decrease / increase] of about [<m>1.881</m> / <m>60.380</m>] [inches / feet] in average [trunk diameter / height].</p>
+      </task>
+    </exercise>
+  </page>
+  <page>
+    <!-- MyOpenMath question bank, Form 1, Question 6. -->
+    <exercise xml:id="quiz-linear-regression-att-1-fuel">
+      <introduction>
+        <p>Frederick conducts research on the environmental impact of automobiles. To investigate fuel economy, he collects data on a random sample of automobiles. Frederick records vehicle weight in hundreds of pounds and average fuel economy in miles per gallon (mpg).</p>
+        <tabular halign="center">
+          <row header="yes" bottom="minor"><cell>Vehicle weight (hundreds of pounds)</cell><cell>Fuel economy (mpg)</cell></row>
+          <row><cell>23.9</cell><cell>49.3</cell></row>
+          <row><cell>26</cell><cell>47.4</cell></row>
+          <row><cell>27.4</cell><cell>45.5</cell></row>
+          <row><cell>31.5</cell><cell>44.6</cell></row>
+          <row><cell>32.7</cell><cell>21.8</cell></row>
+          <row><cell>35.6</cell><cell>20.3</cell></row>
+          <row><cell>37.9</cell><cell>17.5</cell></row>
+          <row><cell>45.3</cell><cell>26.5</cell></row>
+          <row><cell>48.4</cell><cell>8.8</cell></row>
+        </tabular>
+      </introduction>
+      <task>
+        <p>Calculate the correlation coefficient, <m>r</m>. Round to three decimal places.</p>
+      </task>
+      <task>
+        <p>Test for a significant correlation at <m>\alpha=0.02</m> using <m>H_0\colon \rho=0</m> and <m>H_A\colon \rho\ne 0</m>. What is the value of the test statistic, <m>t</m>? Round to three decimal places.</p>
+      </task>
+      <task>
+        <p>Calculate the <m>p</m>-value. Round to four decimal places.</p>
+      </task>
+      <task>
+        <p>What is the outcome of the test? Choose one.
+          <ol marker="A.">
+            <li><p>Reject the null hypothesis.</p></li>
+            <li><p>Reject the correlation coefficient.</p></li>
+            <li><p>Do not reject the null hypothesis.</p></li>
+            <li><p>Accept the regression model.</p></li>
+            <li><p>Accept the claim.</p></li>
+            <li><p>The test is inconclusive.</p></li>
+          </ol>
+        </p>
+      </task>
+      <task>
+        <p>What is the conclusion? Choose one.
+          <ol marker="A.">
+            <li><p>There is not a significant relationship between vehicle weight and fuel economy.</p></li>
+            <li><p>There is a significant relationship between vehicle weight and fuel economy.</p></li>
+            <li><p>The test is inconclusive.</p></li>
+          </ol>
+        </p>
+      </task>
+    </exercise>
+  </page>
+</worksheet>

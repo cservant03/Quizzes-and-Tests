@@ -1,0 +1,68 @@
+<worksheet xml:id="quiz-inference-two-means-att-2">
+  <title>Quiz: Inference for Two Means Attempt 2</title>
+  <introduction>
+    <p>Name:</p>
+    <p>For the claim and each hypothesis, circle one parameter and one comparison symbol in each row. Write the comparison value to the right of your selections.</p>
+  </introduction>
+  <page>
+    <!-- MyOpenMath question bank, Form 5, Question 9 -->
+    <exercise xml:id="two-means-a2-echinacea">
+      <statement>
+        <p>In a randomized, double-blind, placebo-controlled trial, researchers tested echinacea as a treatment for upper respiratory infections in children. Among <m>309</m> children treated with echinacea, the mean number of days with fever was <m>0.95</m>, with a standard deviation of <m>1.74</m> days. Among <m>388</m> children given a placebo, the mean was <m>0.65</m>, with a standard deviation of <m>1.73</m> days.</p>
+        <p>At <m>\alpha=0.05</m>, test the claim that echinacea reduces the mean number of days with fever. Assume unequal population variances. Use echinacea (group 1) minus placebo (group 2).</p>
+        <ol marker="(a)">
+          <li><p>Claim<m>\quad(\mu_1-\mu_2,\;p,\;r,\;\mathrm{med})\qquad(\lt,\;\leq,\;=,\;\neq,\;\geq,\;\gt)</m></p></li>
+          <li><p><m>H_0</m><m>\quad(\mu_1-\mu_2,\;p,\;r,\;\mathrm{med})\qquad(\lt,\;\leq,\;=,\;\neq,\;\geq,\;\gt)</m></p></li>
+          <li><p><m>H_a</m><m>\quad(\mu_1-\mu_2,\;p,\;r,\;\mathrm{med})\qquad(\lt,\;\leq,\;=,\;\neq,\;\geq,\;\gt)</m></p></li>
+          <li><p>Find the test statistic. Round to two decimal places.</p></li>
+          <li><p>Find the <m>p</m>-value. Round to four decimal places.</p></li>
+          <li><p>Circle your decision. <q>Reject <m>H_0</m></q> or <q>Fail to reject <m>H_0</m></q>.</p></li>
+          <li><p>State your conclusion about the claim in context.</p></li>
+          <li><p>Was a hypothesis test necessary to answer this claim? Why or why not?</p></li>
+        </ol>
+      </statement>
+    </exercise>
+  </page>
+  <page>
+    <!-- MyOpenMath question bank, Form 3, Question 6 -->
+    <exercise xml:id="two-means-a2-captopril">
+      <statement>
+        <p>Captopril is a drug designed to lower systolic blood pressure. Each subject’s systolic blood pressure was measured before and after the drug was taken. The readings are given in mm Hg.</p>
+        <p>At <m>\alpha=0.07</m>, is there sufficient evidence to support the claim that captopril lowers systolic blood pressure? Assume that systolic blood pressures are normally distributed. For each subject, use <m>d=\text{before}-\text{after}</m>.</p>
+        <tabular halign="center" row-headers="yes">
+          <col halign="left"/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <row header="yes" bottom="minor">
+            <cell>Subject</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell>
+          </row>
+          <row>
+            <cell>Before (mm Hg)</cell><cell>116</cell><cell>141</cell><cell>137</cell><cell>139</cell><cell>102</cell><cell>148</cell>
+          </row>
+          <row>
+            <cell>After (mm Hg)</cell><cell>110</cell><cell>106</cell><cell>85</cell><cell>95</cell><cell>82</cell><cell>82</cell>
+          </row>
+        </tabular>
+        <ol marker="(a)">
+          <li><p>Claim<m>\quad(\mu_d,\;p,\;r,\;\mathrm{med})\qquad(\lt,\;\leq,\;=,\;\neq,\;\geq,\;\gt)</m></p></li>
+          <li><p><m>H_0</m><m>\quad(\mu_d,\;p,\;r,\;\mathrm{med})\qquad(\lt,\;\leq,\;=,\;\neq,\;\geq,\;\gt)</m></p></li>
+          <li><p><m>H_a</m><m>\quad(\mu_d,\;p,\;r,\;\mathrm{med})\qquad(\lt,\;\leq,\;=,\;\neq,\;\geq,\;\gt)</m></p></li>
+          <li><p>Find the critical value or values. Round to two decimal places.</p></li>
+          <li>
+            <p>Mark the critical value or values on the axis and shade the rejection region.</p>
+            <image xml:id="two-means-a2-captopril-curve" source="two-means-a2-captopril-curve.png" width="68%">
+              <shortdescription>Unshaded t curve centered at zero. The horizontal axis is labeled at each integer from minus four to four.</shortdescription>
+            </image>
+          </li>
+          <li><p>Find the test statistic. Round to two decimal places.</p></li>
+          <li><p>Circle your decision. <q>Reject <m>H_0</m></q> or <q>Fail to reject <m>H_0</m></q>.</p></li>
+          <li><p>State your conclusion about the claim in context.</p></li>
+        </ol>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

@@ -1,0 +1,101 @@
+<worksheet xml:id="quiz-inference-two-means-att-1">
+  <title>Quiz: Inference for Two Means Attempt 1</title>
+
+  <introduction>
+    <p>Name: <fillin characters="45"/></p>
+    
+    <assemblage>
+      <p>
+        <me>
+          t=\dfrac{\bar d-\mu_d}{s_d/\sqrt{n}},
+          \qquad \mathrm{df}=n-1
+        </me>
+        <c>t.test(x, y, mu = mu0, alternative = "greater", "less", or "two.sided", paired = T)</c>
+        or <c>t.test(d, mu = mu0, alternative = "greater", "less", or "two.sided")</c>
+      </p>
+      <p>
+        <me>
+          t=\dfrac{\bar{x}_1-\bar{x}_2-(\mu_1-\mu_2)}
+                  {\sqrt{\dfrac{s_1^2}{n_1}+\dfrac{s_2^2}{n_2}}},
+          \qquad \mathrm{df}=\min(n_1-1,n_2-1)
+        </me>
+        <c>t.test(x, y, mu = mu0, alternative = "greater", "less", or "two.sided")</c>
+      </p>
+    </assemblage>
+  </introduction>
+  
+    <exercise xml:id="two-means-a1-dde">
+      <introduction>
+        <p>In a study of DDT exposure and breast cancer, researchers measured blood levels of DDE, a byproduct of DDT. Women diagnosed with breast cancer over a six-year period were matched with healthy controls on age, menopausal status, and date of blood donation.</p>
+        <p>For each pair, the difference <m>d</m> was the patient's DDE level minus the control's. The <m>212</m> differences had a mean of <m>2.5</m> ng/mL and a standard deviation of <m>14.4</m> ng/mL. At <m>\alpha=0.09</m>, test the claim that the mean blood levels of DDE are the same for women with breast cancer and for healthy controls.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><ul marker="" cols="2">
+            <li><p>Claim:</p></li>
+            <li><p>Opposite:</p></li>
+            <li><p><m>H_0</m>:</p></li>
+            <li><p><m>H_a</m>:</p></li>
+          </ul></p>
+        </statement>
+      </task>
+      <task workspace = "0.1in">
+        <statement>
+          <p>Find the test statistic. Round to two decimal places.</p>
+        </statement>
+      </task>
+      <task workspace = "0.1in">
+        <statement>
+          <p>Find the <m>p</m>-value rounded to four decimal places or the critical value rounded to two decimal places.</p>
+        </statement>
+      </task>
+      <task workspace = "0.1in">
+        <statement>
+          <p>What decision can be made?</p>
+        </statement>
+      </task>
+      <task workspace = "0.2in">
+        <statement>
+          <p>State your conclusion about the claim in context.</p>
+        </statement>
+      </task>
+    </exercise>
+    
+    <exercise xml:id="two-means-a1-croup">
+      <introduction>
+        <p>In a randomized controlled trial of children with viral croup, <m>50</m> children received low-humidity treatment and <m>50</m> other children received high-humidity treatment. After one hour, the low-humidity group had a mean Westley Croup Score of <m>0.95</m> with a standard deviation of <m>1.17</m>. The high-humidity group had a mean score of <m>1.07</m> with a standard deviation of <m>1.04</m>.</p>
+        <p>At <m>\alpha=0.05</m>, test the claim that the two population mean scores are equal. Assume unequal population variances. Use low humidity (group 1) minus high humidity (group 2).</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><ul marker="" cols="2">
+            <li><p>Claim:</p></li>
+            <li><p>Opposite:</p></li>
+            <li><p><m>H_0</m>:</p></li>
+            <li><p><m>H_a</m>:</p></li>
+          </ul></p>
+        </statement>
+      </task>
+      <task workspace = "0.1in">
+        <statement>
+          <p>Find the test statistic. Round to two decimal places.</p>
+        </statement>
+      </task>
+      <task workspace = "0.1in">
+        <statement>
+          <p>Find the <m>p</m>-value rounded to four decimal places or the critical value rounded to two decimal places.</p>
+        </statement>
+      </task>
+      <task workspace = "0.1in">
+        <statement>
+          <p>What decision can be made?</p>
+        </statement>
+      </task>
+      <task workspace = "0.2in">
+        <statement>
+          <p>State your conclusion about the claim in context.</p>
+        </statement>
+      </task>
+    </exercise>
+    
+</worksheet>
