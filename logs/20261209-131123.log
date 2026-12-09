@@ -1,12 +1,12 @@
-WARNING : Using CLI version 2.56.2 but project's `requirements.txt`
+WARNING : Using CLI version 2.58.0 but project's `requirements.txt`
 WARNING : is configured to use 2.51.0. Consider either installing
 WARNING : CLI version 2.51.0 or running `pretext update-project`
-WARNING : to update `requirements.txt` and other managed files to match 2.56.2.
+WARNING : to update `requirements.txt` and other managed files to match 2.58.0.
 INFO    : Staging deployment according to strategy pelican_default
 INFO    : Staging `course` at `/home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/output/stage/course`.
 INFO    : Staging generated site at `/home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/output/stage`.
-INFO    : XSL conversion of /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx by /home/cservant/.ptx/2.56.2/core/xsl/utilities/pretext-enhanced-source.xsl
-INFO    : successful application of /home/cservant/.ptx/2.56.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/source/main.ptx by /home/cservant/.ptx/2.58.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/cservant/.ptx/2.58.0/core/xsl/utilities/pretext-enhanced-source.xsl
 INFO    : Deployment is now staged at `/home/cservant/Dropbox/SVSU/Semester Materials/Quizzes-and-Tests/output/stage`.
 INFO    : Preparing to deploy from active `main` git branch.
 
@@ -15,7 +15,7 @@ WARNING : Don't forget to either add and commit the changes to your source with 
 WARNING : Just deploying your built project will not save changes to your source on GitHub.`
 INFO    : Committing your latest build to the `gh-pages` branch.
 INFO    : 
-INFO    : Attempting to connect to remote repository at `https://github.com/cservant03/Quizzes-and-Tests.git`...
+INFO    : Attempting to connect to remote repository at `https://github.com/cservant03/Quizzes-and-Tests/`...
 INFO    : Latest build successfully pushed to GitHub!
 
 INFO    : To enable GitHub Pages, visit

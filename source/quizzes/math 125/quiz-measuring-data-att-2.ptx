@@ -1,66 +1,45 @@
-<!-- Questions adapted from the supplied MyOpenMath bank. License: https://www.myopenmath.com/course/showlicense.php?id=7039-7040-7041-1040-7063-1259061-562386-6747-1830707-1792396-756378-431339 -->
+
 <worksheet>
   <title>Quiz: Measuring Data Attempt 2</title>
   <introduction>
     <p>Name: <fillin characters="45"/>
     </p>
-    <assemblage>
-      <p>
-        <m>\bar{x}=\dfrac{\sum x_i}{n}\qquad \bar{x}=\dfrac{\sum x_i f_i}{\sum f_i}</m>
-      </p>
-      <p>
-        <m>s=\sqrt{\dfrac{\sum (x_i-\bar{x})^2}{n-1}}</m>
-      </p>
-    </assemblage>
   </introduction>
   <exercise>
     <introduction>
       <p>Amina has surveyed their 25 classmates about the number of cars in their household and received the following frequency table:</p>
-      <tabular>
+      <tabular left="medium" right="medium" top="medium" bottom="medium">
         <row header="yes">
           <cell>Number of Cars</cell>
           <cell>Frequency</cell>
-          <cell>Cumulative Frequency</cell>
         </row>
         <row>
           <cell>0</cell>
-          <cell>7</cell>
           <cell>7</cell>
         </row>
         <row>
           <cell>1</cell>
           <cell>4</cell>
-          <cell>11</cell>
         </row>
         <row>
           <cell>2</cell>
           <cell>3</cell>
-          <cell>14</cell>
         </row>
         <row>
           <cell>3</cell>
           <cell>3</cell>
-          <cell>17</cell>
         </row>
         <row>
           <cell>4</cell>
           <cell>2</cell>
-          <cell>19</cell>
         </row>
         <row>
           <cell>5</cell>
           <cell>3</cell>
-          <cell>22</cell>
         </row>
         <row>
           <cell>6</cell>
           <cell>3</cell>
-          <cell>25</cell>
-        </row>
-        <row>
-          <cell>Total</cell>
-          <cell>25</cell>
-          <cell/>
         </row>
       </tabular>
     </introduction>
