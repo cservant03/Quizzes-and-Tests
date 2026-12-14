@@ -1,0 +1,150 @@
+<worksheet>
+  <title>Quiz: Describing Numerical Data Attempt 3</title>
+
+  <introduction>
+    <p>
+      Name: <fillin characters="45"/>
+    </p>
+
+    <assemblage>
+      <p>
+        <ul cols="2">
+          <li><p><c>mean(x)</c></p></li>
+          <li><p><c>median(x)</c></p></li>
+          <li><p><c>sd(x)</c></p></li>
+          <li><p><c>var(x)</c></p></li>
+          <li><p><c>sd(x)*sqrt((n-1)/n)</c></p></li>
+          <li><p><c>min(x)</c></p></li>
+          <li><p><c>max(x)</c></p></li>
+          <li><p><c>quantile(x, type = 2)</c></p></li>
+          <li><p><c>IQR(x, type = 2)</c></p></li>
+          <li><p>Lower outlier fence: Q1 - 1.5 * IQR</p></li>
+          <li><p>Upper outlier fence: Q3 + 1.5 * IQR</p></li>
+        </ul>
+      </p>
+    </assemblage>
+  </introduction>
+
+  <page>
+    <exercise>
+      <introduction>
+        <p>
+          A biologist measured the heights of 50 sunflower seedlings after three weeks.
+          Each bin includes its lower endpoint and excludes its upper endpoint.
+        </p>
+        <image source="images/dnd-att-3-seedling-heights.png" width="43%">
+          <description>
+            Histogram of seedling heights in centimeters. The seven bins from
+            5 to 40 centimeters have width 5 centimeters and frequencies
+            2, 2, 4, 6, 12, 16, and 8, respectively.
+          </description>
+        </image>
+      </introduction>
+      <task workspace="0.15in">
+        <statement>
+          <p>How many seedlings were at least 25 cm tall but less than 30 cm tall?</p>
+        </statement>
+      </task>
+      <task workspace="0.25in">
+        <statement>
+          <p>
+            Describe the shape of the distribution. Would you expect the mean
+            to be greater than, less than, or about the same as the median?
+          </p>
+        </statement>
+      </task>
+      <task workspace="0.3in">
+        <statement>
+          <p>Which measure of center best describes a typical seedling height? Explain why.</p>
+        </statement>
+      </task>
+    </exercise>
+
+    <exercise workspace="0.6in">
+      <statement>
+        <p>
+          The table gives the masses, in grams, of a sample of nine strawberries.
+          Find the mean, median, and sample standard deviation.
+          Round each answer to two decimal places.
+        </p>
+        <tabular row-headers="yes" halign="center" valign="middle"
+                 top="medium" left="medium" bottom="medium" right="medium">
+          <row>
+            <cell right="medium"><m>x</m></cell>
+            <cell>18.6</cell>
+            <cell>12.4</cell>
+            <cell>21.3</cell>
+            <cell>16.8</cell>
+            <cell>14.7</cell>
+            <cell>19.2</cell>
+            <cell>15.5</cell>
+            <cell>23.1</cell>
+            <cell>17.6</cell>
+          </row>
+        </tabular>
+      </statement>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise workspace="1.5in">
+      <statement>
+        <p>
+          A researcher recorded the lengths of 12 fish and calculated a mean length
+          of 18.5 cm. One fish was recorded as 29.6 cm, but its actual length was
+          20.6 cm. What is the corrected mean length of the 12 fish?
+          Round your answer to two decimal places.
+        </p>
+      </statement>
+    </exercise>
+
+    <exercise>
+      <introduction>
+        <p>
+          A biologist timed one foraging trip for each of 80 honeybees.
+          The box plot and summary statistics show the trip durations in minutes.
+        </p>
+        <image source="images/dnd-att-3-foraging-times.png" width="63%">
+          <description>
+            Horizontal box plot of trip durations in minutes. The left whisker
+            ends at 18, the box extends from 22 to 34 with a vertical line at 26,
+            and the right whisker ends at 50. There are no points beyond the whiskers.
+          </description>
+        </image>
+        <p>
+          <me>\bar{x}=28.5 \qquad s=8.2 \qquad n=80</me>
+        </p>
+      </introduction>
+      <task workspace="0.35in">
+        <statement>
+          <p>Find each of the following in minutes.</p>
+          <p>
+            <ul cols="3">
+              <li><p>Range:</p></li>
+              <li><p>Median:</p></li>
+              <li><p>Interquartile range:</p></li>
+            </ul>
+          </p>
+        </statement>
+      </task>
+      <task workspace="0.45in">
+        <statement>
+          <p>
+            Approximately what proportion of the trips lasted between
+            <m>26</m> and <m>34</m> minutes? Give your answer as a decimal
+            rounded to two decimal places.
+          </p>
+        </statement>
+      </task>
+      <task workspace="0.65in">
+        <statement>
+          <p>
+            Does the box plot suggest that the distribution of trip durations
+            is skewed left, skewed right, or approximately symmetric?
+            Explain how you know.
+          </p>
+        </statement>
+      </task>
+    </exercise>
+  </page>
+</worksheet>
