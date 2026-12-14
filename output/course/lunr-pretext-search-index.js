@@ -2915,6 +2915,87 @@ var ptx_lunr_docs = [
   "number": "4",
   "title": "",
   "body": "  A test was given to a group of students. The grades and gender are summarized below.     A  B  C  Total    Male  8  19  4  31    Female  9  10  14  33    Total  17  29  18  64    If one student is chosen at random from those who took the test, find the probability that the student was female given that they received a B.   "
+},
+{
+  "id": "lib-art-quizzes-45",
+  "level": "1",
+  "url": "lib-art-quizzes-45.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Probability Attempt 2",
+  "body": " Quiz: Probability Attempt 2   Name:                      If and are mutually exclusive, .              If and are independent, .          Give an example of an event that has a probability of and explain what a probability of means.      A group of people were asked if they had run a red light in the last year. 410 responded \"yes\", and 201 responded \"no\". Find the probability that if a person is chosen at random, they have run a red light in the last year.        Maymay buys a bag of cookies that contains 5 chocolate chip cookies, 9 peanut butter cookies, 6 sugar cookies and 6 oatmeal cookies. What is the probability that Maymay reaches in the bag and randomly selects a sugar cookie from the bag, eats it, then reaches back in the bag and randomly selects a peanut butter cookie?      The table summarizes results from 977 pedestrian deaths that were caused by automobile accidents.    Driver  Pedestrian Intoxicated?    Intoxicated?  Yes  No    Yes  53  70    No  219  635    If one of the pedestrian deaths is randomly selected, find the probability that the pedestrian was intoxicated or the driver was intoxicated.     "
+},
+{
+  "id": "lib-art-quizzes-45-3-1",
+  "level": "2",
+  "url": "lib-art-quizzes-45.html#lib-art-quizzes-45-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Give an example of an event that has a probability of and explain what a probability of means.   "
+},
+{
+  "id": "lib-art-quizzes-45-3-2",
+  "level": "2",
+  "url": "lib-art-quizzes-45.html#lib-art-quizzes-45-3-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  A group of people were asked if they had run a red light in the last year. 410 responded \"yes\", and 201 responded \"no\". Find the probability that if a person is chosen at random, they have run a red light in the last year.   "
+},
+{
+  "id": "lib-art-quizzes-45-4-1",
+  "level": "2",
+  "url": "lib-art-quizzes-45.html#lib-art-quizzes-45-4-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Maymay buys a bag of cookies that contains 5 chocolate chip cookies, 9 peanut butter cookies, 6 sugar cookies and 6 oatmeal cookies. What is the probability that Maymay reaches in the bag and randomly selects a sugar cookie from the bag, eats it, then reaches back in the bag and randomly selects a peanut butter cookie?   "
+},
+{
+  "id": "lib-art-quizzes-45-4-2",
+  "level": "2",
+  "url": "lib-art-quizzes-45.html#lib-art-quizzes-45-4-2",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  The table summarizes results from 977 pedestrian deaths that were caused by automobile accidents.    Driver  Pedestrian Intoxicated?    Intoxicated?  Yes  No    Yes  53  70    No  219  635    If one of the pedestrian deaths is randomly selected, find the probability that the pedestrian was intoxicated or the driver was intoxicated.   "
+},
+{
+  "id": "quiz-fractals-att-1",
+  "level": "1",
+  "url": "quiz-fractals-att-1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Fractals Attempt 1",
+  "body": " Quiz: Fractals Attempt 1   Name:           At each step, replace every shaded square with a scaled copy of the Stage 1 pattern.   Stages 0, 1, and 2 of a self-similar square pattern.   Stage 0 is a filled square. Stage 1 divides the square into a three-by-three grid. The left and right columns and the center square are shaded. Stage 2 repeats this pattern inside each shaded square of Stage 1.    Find the number of self-similar copies , the scaling factor that enlarges one copy to the size of the whole, and the fractal dimension . Round to three decimal places.        The graph shows the Mandelbrot orbit for . The large dot marks . The segments connect consecutive terms.  Does the sequence appear to escape, approach a fixed value, or approach a periodic cycle? If it approaches a cycle, give its smallest period.  Explain how the graph supports your answer.    Orbit in the complex plane with line segments joining successive terms.   The large dot is at . To three decimal places, the next points are , , , , and . Later segments lie on top of the earlier ones at this scale.           For the Mandelbrot sequence with , calculate , , , and . Show your work and write each term in form.     "
+},
+{
+  "id": "quiz-fractals-att-1-dimension",
+  "level": "2",
+  "url": "quiz-fractals-att-1.html#quiz-fractals-att-1-dimension",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  At each step, replace every shaded square with a scaled copy of the Stage 1 pattern.   Stages 0, 1, and 2 of a self-similar square pattern.   Stage 0 is a filled square. Stage 1 divides the square into a three-by-three grid. The left and right columns and the center square are shaded. Stage 2 repeats this pattern inside each shaded square of Stage 1.    Find the number of self-similar copies , the scaling factor that enlarges one copy to the size of the whole, and the fractal dimension . Round to three decimal places.   "
+},
+{
+  "id": "quiz-fractals-att-1-orbit",
+  "level": "2",
+  "url": "quiz-fractals-att-1.html#quiz-fractals-att-1-orbit",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "    The graph shows the Mandelbrot orbit for . The large dot marks . The segments connect consecutive terms.  Does the sequence appear to escape, approach a fixed value, or approach a periodic cycle? If it approaches a cycle, give its smallest period.  Explain how the graph supports your answer.    Orbit in the complex plane with line segments joining successive terms.   The large dot is at . To three decimal places, the next points are , , , , and . Later segments lie on top of the earlier ones at this scale.      "
+},
+{
+  "id": "quiz-fractals-att-1-terms",
+  "level": "2",
+  "url": "quiz-fractals-att-1.html#quiz-fractals-att-1-terms",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  For the Mandelbrot sequence with , calculate , , , and . Show your work and write each term in form.   "
 }
 ]
 

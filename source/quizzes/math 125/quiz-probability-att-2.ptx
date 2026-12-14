@@ -1,0 +1,103 @@
+
+<worksheet>
+  <title>Quiz: Probability Attempt 2</title>
+  <introduction>
+    <p>Name: <fillin characters="45"/>
+    </p>
+
+    <assemblage>
+        <p>
+            <ul>
+            <li>
+                <p>
+                <m>P(E)=\dfrac{\text{number of outcomes in }E}{\text{total number of outcomes in }S}</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                <m>P(A^c)=1-P(A)</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                <m>P(A\text{ or }B)=P(A)+P(B)-P(A\text{ and }B)</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                If <m>A</m> and <m>B</m> are mutually exclusive, <m>P(A\text{ or }B)=P(A)+P(B)</m>.
+                </p>
+            </li>
+            <li>
+                <p>
+                <m>P(B\mid A)=\dfrac{P(A\cap B)}{P(A)}</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                <m>P(A\text{ and }B)=P(A)\cdot P(B\mid A)</m>
+                </p>
+            </li>
+            <li>
+                <p>
+                If <m>A</m> and <m>B</m> are independent, <m>P(A\text{ and }B)=P(A)\cdot P(B)</m>.
+                </p>
+            </li>
+            </ul>
+        </p>
+    </assemblage>
+  </introduction>
+
+  <page>
+    <exercise workspace = "2in">
+        <statement>
+            <p>Give an example of an event that has a probability of <m>1</m> and explain what a probability of <m>1</m> means.</p>
+        </statement>
+    </exercise>
+
+    <exercise workspace = "2in">
+        <statement>
+            <p>A group of people were asked if they had run a red light in the last year. 410 responded "yes", and 201 responded "no". Find the probability that if a person is chosen at random, they have run a red light in the last year.</p>
+        </statement>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise workspace = "2in">
+        <statement>
+            <p> Maymay buys a bag of cookies that contains 5 chocolate chip cookies, 9 peanut butter cookies, 6 sugar cookies and 6 oatmeal cookies. What is the probability that Maymay reaches in the bag and randomly selects a sugar cookie from the bag, eats it, then reaches back in the bag and randomly selects a peanut butter cookie?</p>
+        </statement>
+    </exercise>
+    
+    <exercise workspace="3in">
+        <statement>
+            <p>The table summarizes results from 977 pedestrian deaths that were caused by automobile accidents.</p>
+
+            <tabular halign="center" valign="middle" row-headers="yes"
+         top="minor" bottom="minor" left="minor" right="minor">
+                <row header="yes">
+                    <cell bottom="none">Driver</cell>
+                    <cell colspan="2">Pedestrian Intoxicated?</cell>
+                </row>
+                <row header="yes">
+                    <cell>Intoxicated?</cell>
+                    <cell>Yes</cell>
+                    <cell>No</cell>
+                </row>
+                <row>
+                    <cell>Yes</cell>
+                    <cell>53</cell>
+                    <cell>70</cell>
+                </row>
+                <row>
+                    <cell>No</cell>
+                    <cell>219</cell>
+                    <cell>635</cell>
+                </row>
+                </tabular>
+
+            <p>If one of the pedestrian deaths is randomly selected, find the probability that the pedestrian was intoxicated or the driver was intoxicated.</p>
+        </statement>
+        </exercise>
+  </page>
+</worksheet>

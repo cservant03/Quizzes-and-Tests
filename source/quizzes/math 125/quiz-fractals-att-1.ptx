@@ -1,0 +1,68 @@
+<worksheet xml:id="quiz-fractals-att-1">
+  <title>Quiz: Fractals Attempt 1</title>
+  <introduction>
+    <p>Name: <fillin characters="45"/></p>
+    <assemblage>
+      <p>
+        <me>D=\dfrac{\ln C}{\ln S}\qquad i^2=-1\qquad z_0=0,\quad z_{n+1}=z_n^2+c</me>
+      </p>
+    </assemblage>
+  </introduction>
+  <page>
+    <exercise xml:id="quiz-fractals-att-1-dimension" workspace="0.6in">
+      <statement>
+        <p>At each step, replace every shaded square with a scaled copy of the Stage 1 pattern.</p>
+        <image source="images/quiz-fractals-att-1-stages.png" width="63%">
+          <shortdescription>Stages 0, 1, and 2 of a self-similar square pattern.</shortdescription>
+          <description>
+            <p>Stage 0 is a filled square. Stage 1 divides the square into a three-by-three grid.
+            The left and right columns and the center square are shaded. Stage 2 repeats this
+            pattern inside each shaded square of Stage 1.</p>
+          </description>
+        </image>
+        <p>
+          Find the number of self-similar copies <m>C</m>, the scaling factor <m>S</m> that
+          enlarges one copy to the size of the whole, and the fractal dimension <m>D</m>.
+          Round <m>D</m> to three decimal places.
+        </p>
+      </statement>
+    </exercise>
+    <exercise xml:id="quiz-fractals-att-1-orbit" workspace="0.8in">
+      <statement>
+        <sidebyside widths="53% 43%" margins="0%" valign="middle">
+          <stack>
+            <p>
+              The graph shows the Mandelbrot orbit for <m>c=-0.125+0.74i</m>.
+              The large dot marks <m>z_1=c</m>. The segments connect consecutive terms.
+            </p>
+            <p>
+              Does the sequence appear to escape, approach a fixed value, or approach
+              a periodic cycle? If it approaches a cycle, give its smallest period.
+            </p>
+            <p>Explain how the graph supports your answer.</p>
+          </stack>
+          <image source="images/quiz-fractals-att-1-orbit.png">
+            <shortdescription>Orbit in the complex plane with line segments joining successive terms.</shortdescription>
+            <description>
+              <p>The large dot is at <m>(-0.125,0.74)</m>. To three decimal places, the
+              next points are <m>(-0.657,0.555)</m>, <m>(-0.001,0.011)</m>,
+              <m>(-0.125,0.740)</m>, <m>(-0.657,0.555)</m>, and <m>(-0.001,0.011)</m>.
+              Later segments lie on top of the earlier ones at this scale.</p>
+            </description>
+          </image>
+        </sidebyside>
+      </statement>
+    </exercise>
+  </page>
+  <page>
+    <exercise xml:id="quiz-fractals-att-1-terms" workspace="1.5in">
+      <statement>
+        <p>
+          For the Mandelbrot sequence with <m>c=-1-i</m>, calculate
+          <m>z_1</m>, <m>z_2</m>, <m>z_3</m>, and <m>z_4</m>.
+          Show your work and write each term in <m>a+bi</m> form.
+        </p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>
