@@ -901,6 +901,51 @@ var ptx_lunr_docs = [
   "body": "  A box-and-whisker plot for the sample data set My Data is shown, along with additional statistics.          Find each of the following.   Range:  Median:  Interquartile range:       Approximately what proportion of the data falls between and ? Give your answer as a decimal rounded to two decimal places.      Does the box plot suggest that the data are skewed left, skewed right, or approximately symmetric? Explain how you know.    "
 },
 {
+  "id": "biostat-quizzes-27",
+  "level": "1",
+  "url": "biostat-quizzes-27.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Describing Numerical Data Attempt 3",
+  "body": " Quiz: Describing Numerical Data Attempt 3   Name:      mean(x)  median(x)  sd(x)  var(x)  sd(x)*sqrt((n-1)\/n)  min(x)  max(x)  quantile(x, type = 2)  IQR(x, type = 2)  Lower outlier fence: Q1 - 1.5 * IQR  Upper outlier fence: Q3 + 1.5 * IQR         A biologist measured the heights of 50 sunflower seedlings after three weeks. Each bin includes its lower endpoint and excludes its upper endpoint.   Histogram of seedling heights in centimeters. The seven bins from 5 to 40 centimeters have width 5 centimeters and frequencies 2, 2, 4, 6, 12, 16, and 8, respectively.      How many seedlings were at least 25 cm tall but less than 30 cm tall?      Describe the shape of the distribution. Would you expect the mean to be greater than, less than, or about the same as the median?      Which measure of center best describes a typical seedling height? Explain why.       The table gives the masses, in grams, of a sample of nine strawberries. Find the mean, median, and sample standard deviation. Round each answer to two decimal places.     18.6  12.4  21.3  16.8  14.7  19.2  15.5  23.1  17.6          A researcher recorded the lengths of 12 fish and calculated a mean length of 18.5 cm. One fish was recorded as 29.6 cm, but its actual length was 20.6 cm. What is the corrected mean length of the 12 fish? Round your answer to two decimal places.      A biologist timed one foraging trip for each of 80 honeybees. The box plot and summary statistics show the trip durations in minutes.   Horizontal box plot of trip durations in minutes. The left whisker ends at 18, the box extends from 22 to 34 with a vertical line at 26, and the right whisker ends at 50. There are no points beyond the whiskers.         Find each of the following in minutes.    Range:  Median:  Interquartile range:        Approximately what proportion of the trips lasted between and minutes? Give your answer as a decimal rounded to two decimal places.      Does the box plot suggest that the distribution of trip durations is skewed left, skewed right, or approximately symmetric? Explain how you know.      "
+},
+{
+  "id": "biostat-quizzes-27-3-1",
+  "level": "2",
+  "url": "biostat-quizzes-27.html#biostat-quizzes-27-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  A biologist measured the heights of 50 sunflower seedlings after three weeks. Each bin includes its lower endpoint and excludes its upper endpoint.   Histogram of seedling heights in centimeters. The seven bins from 5 to 40 centimeters have width 5 centimeters and frequencies 2, 2, 4, 6, 12, 16, and 8, respectively.      How many seedlings were at least 25 cm tall but less than 30 cm tall?      Describe the shape of the distribution. Would you expect the mean to be greater than, less than, or about the same as the median?      Which measure of center best describes a typical seedling height? Explain why.    "
+},
+{
+  "id": "biostat-quizzes-27-3-2",
+  "level": "2",
+  "url": "biostat-quizzes-27.html#biostat-quizzes-27-3-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The table gives the masses, in grams, of a sample of nine strawberries. Find the mean, median, and sample standard deviation. Round each answer to two decimal places.     18.6  12.4  21.3  16.8  14.7  19.2  15.5  23.1  17.6     "
+},
+{
+  "id": "biostat-quizzes-27-4-1",
+  "level": "2",
+  "url": "biostat-quizzes-27.html#biostat-quizzes-27-4-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A researcher recorded the lengths of 12 fish and calculated a mean length of 18.5 cm. One fish was recorded as 29.6 cm, but its actual length was 20.6 cm. What is the corrected mean length of the 12 fish? Round your answer to two decimal places.   "
+},
+{
+  "id": "biostat-quizzes-27-4-2",
+  "level": "2",
+  "url": "biostat-quizzes-27.html#biostat-quizzes-27-4-2",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A biologist timed one foraging trip for each of 80 honeybees. The box plot and summary statistics show the trip durations in minutes.   Horizontal box plot of trip durations in minutes. The left whisker ends at 18, the box extends from 22 to 34 with a vertical line at 26, and the right whisker ends at 50. There are no points beyond the whiskers.         Find each of the following in minutes.    Range:  Median:  Interquartile range:        Approximately what proportion of the trips lasted between and minutes? Give your answer as a decimal rounded to two decimal places.      Does the box plot suggest that the distribution of trip durations is skewed left, skewed right, or approximately symmetric? Explain how you know.    "
+},
+{
   "id": "quiz-t-f-distributions-att-1",
   "level": "1",
   "url": "quiz-t-f-distributions-att-1.html",
@@ -1060,7 +1105,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Quiz: Inference for Two Means Attempt 2",
-  "body": " Quiz: Inference for Two Means Attempt 2   Name:  For the claim and each hypothesis, circle one parameter and one comparison symbol in each row. Write the comparison value to the right of your selections.       In a randomized, double-blind, placebo-controlled trial, researchers tested echinacea as a treatment for upper respiratory infections in children. Among children treated with echinacea, the mean number of days with fever was , with a standard deviation of days. Among children given a placebo, the mean was , with a standard deviation of days.  At , test the claim that echinacea reduces the mean number of days with fever. Assume unequal population variances. Use echinacea (group 1) minus placebo (group 2).   Claim    Find the test statistic. Round to two decimal places.  Find the -value. Round to four decimal places.  Circle your decision. Reject or Fail to reject .  State your conclusion about the claim in context.  Was a hypothesis test necessary to answer this claim? Why or why not?          Captopril is a drug designed to lower systolic blood pressure. Each subject’s systolic blood pressure was measured before and after the drug was taken. The readings are given in mm Hg.  At , is there sufficient evidence to support the claim that captopril lowers systolic blood pressure? Assume that systolic blood pressures are normally distributed. For each subject, use .           Subject 1 2 3 4 5 6    Before (mm Hg) 116 141 137 139 102 148    After (mm Hg) 110 106 85 95 82 82     Claim    Find the critical value or values. Round to two decimal places.   Mark the critical value or values on the axis and shade the rejection region.   Unshaded t curve centered at zero. The horizontal axis is labeled at each integer from minus four to four.    Find the test statistic. Round to two decimal places.  Circle your decision. Reject or Fail to reject .  State your conclusion about the claim in context.      "
+  "body": " Quiz: Inference for Two Means Attempt 2   Name:     t.test(x, y, mu = mu0, alternative = \"greater\", \"less\", or \"two.sided\", paired = T) or t.test(d, mu = mu0, alternative = \"greater\", \"less\", or \"two.sided\")     t.test(x, y, mu = mu0, alternative = \"greater\", \"less\", or \"two.sided\")        In a randomized, double-blind, placebo-controlled trial, researchers tested echinacea as a treatment for upper respiratory infections in children. Among children treated with echinacea, the mean number of days with fever was , with a standard deviation of days. Among children given a placebo, the mean was , with a standard deviation of days.  At , test the claim that echinacea reduces the mean number of days with fever. Assume unequal population variances. Use echinacea (group 1) minus placebo (group 2).      Claim:  Opposite:  :  :       Find the test statistic. Round to two decimal places.      Find the -value rounded to four decimal places or the critical value rounded to two decimal places.      What decision can be made?      State your conclusion about the claim in context.         Captopril is a drug designed to lower systolic blood pressure. Each subject’s systolic blood pressure was measured before and after the drug was taken. The readings are given in mm Hg.  At , is there sufficient evidence to support the claim that captopril lowers systolic blood pressure? Assume that systolic blood pressures are normally distributed. For each subject, use .           Subject 1 2 3 4 5 6    Before (mm Hg) 116 141 137 139 102 148    After (mm Hg) 110 106 85 95 82 82        Claim:  Opposite:  :  :       Find the test statistic. Round to two decimal places.      Find the -value rounded to four decimal places or the critical value rounded to two decimal places.      What decision can be made?      State your conclusion about the claim in context.      "
 },
 {
   "id": "two-means-a2-echinacea",
@@ -1069,7 +1114,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  In a randomized, double-blind, placebo-controlled trial, researchers tested echinacea as a treatment for upper respiratory infections in children. Among children treated with echinacea, the mean number of days with fever was , with a standard deviation of days. Among children given a placebo, the mean was , with a standard deviation of days.  At , test the claim that echinacea reduces the mean number of days with fever. Assume unequal population variances. Use echinacea (group 1) minus placebo (group 2).   Claim    Find the test statistic. Round to two decimal places.  Find the -value. Round to four decimal places.  Circle your decision. Reject or Fail to reject .  State your conclusion about the claim in context.  Was a hypothesis test necessary to answer this claim? Why or why not?    "
+  "body": "  In a randomized, double-blind, placebo-controlled trial, researchers tested echinacea as a treatment for upper respiratory infections in children. Among children treated with echinacea, the mean number of days with fever was , with a standard deviation of days. Among children given a placebo, the mean was , with a standard deviation of days.  At , test the claim that echinacea reduces the mean number of days with fever. Assume unequal population variances. Use echinacea (group 1) minus placebo (group 2).      Claim:  Opposite:  :  :       Find the test statistic. Round to two decimal places.      Find the -value rounded to four decimal places or the critical value rounded to two decimal places.      What decision can be made?      State your conclusion about the claim in context.    "
 },
 {
   "id": "two-means-a2-captopril",
@@ -1078,7 +1123,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Captopril is a drug designed to lower systolic blood pressure. Each subject’s systolic blood pressure was measured before and after the drug was taken. The readings are given in mm Hg.  At , is there sufficient evidence to support the claim that captopril lowers systolic blood pressure? Assume that systolic blood pressures are normally distributed. For each subject, use .           Subject 1 2 3 4 5 6    Before (mm Hg) 116 141 137 139 102 148    After (mm Hg) 110 106 85 95 82 82     Claim    Find the critical value or values. Round to two decimal places.   Mark the critical value or values on the axis and shade the rejection region.   Unshaded t curve centered at zero. The horizontal axis is labeled at each integer from minus four to four.    Find the test statistic. Round to two decimal places.  Circle your decision. Reject or Fail to reject .  State your conclusion about the claim in context.    "
+  "body": "  Captopril is a drug designed to lower systolic blood pressure. Each subject’s systolic blood pressure was measured before and after the drug was taken. The readings are given in mm Hg.  At , is there sufficient evidence to support the claim that captopril lowers systolic blood pressure? Assume that systolic blood pressures are normally distributed. For each subject, use .           Subject 1 2 3 4 5 6    Before (mm Hg) 116 141 137 139 102 148    After (mm Hg) 110 106 85 95 82 82        Claim:  Opposite:  :  :       Find the test statistic. Round to two decimal places.      Find the -value rounded to four decimal places or the critical value rounded to two decimal places.      What decision can be made?      State your conclusion about the claim in context.    "
 },
 {
   "id": "quiz-inference-more-than-two-means-att-1",
@@ -1113,8 +1158,8 @@ var ptx_lunr_docs = [
   "url": "quiz-inference-more-than-two-means-att-2.html",
   "type": "Worksheet",
   "number": "",
-  "title": "MATH 132B Quiz: Inference for More than Two Means (Attempt 2)",
-  "body": " MATH 132B Quiz: Inference for More than Two Means (Attempt 2)   Name:  For both questions, assume independent random samples from normal populations with equal variances.       (1 point) Complete the empty cells in the ANOVA summary table.         Source S.S. d.f. M.S. -value  Group 1.374  Error 4214 98  Total 46        (4 points) Latasha, Ben, and Kosumi compare three formulas in a nutritional experiment with laboratory rats. Each rat receives one formula. The students weigh each rat before and after the experiment and record its net weight gain in grams. They want to test whether the three formulas result in the same mean weight gain.   Formula A Formula B Formula C  58 32 42  20 54 46  60 49 30  47 58 61  18 65 64  30 39 63  20 25  47   Use a significance level of . Select the students' claim.   At least one of the population means is different.    Use the following hypotheses to complete the empty cells in the ANOVA table.   At least one of the population means is different.         Source df SS MS -value  Group  Error   Select your decision.  Reject .  Fail to reject .       "
+  "title": "Quiz: Inference for More than Two Means Attempt 2",
+  "body": " Quiz: Inference for More than Two Means Attempt 2   Name:   Let be the number of groups and the total number of observations.     Source df SS MS  -value    Group       Error (Residuals)      Total     data = c(data1,data2,data3,...) group = factor(c(rep(\"Group1\", length(data1)), rep(\"Group2\", length(data2)), rep(\"Group3\", length(data3)),...)) summary(aov(data~group))       Complete the empty cells in the ANOVA summary table.         Source S.S. d.f. M.S. -value  Group 1.374  Error 4214 98  Total 46         Latasha, Ben, and Kosumi compare three formulas in a nutritional experiment with laboratory rats. Each rat receives one formula. The students weigh each rat before and after the experiment and record its net weight gain in grams. They want to test whether the three formulas result in the same mean weight gain.   Formula A Formula B Formula C  58 32 42  20 54 46  60 49 30  47 58 61  18 65 64  30 39 63  20 25  47   Use a significance level of to test the student's claim.     "
 },
 {
   "id": "quiz-inference-more-than-two-means-att-2-summary",
@@ -1123,7 +1168,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  (1 point) Complete the empty cells in the ANOVA summary table.         Source S.S. d.f. M.S. -value  Group 1.374  Error 4214 98  Total 46    "
+  "body": "  Complete the empty cells in the ANOVA summary table.         Source S.S. d.f. M.S. -value  Group 1.374  Error 4214 98  Total 46    "
 },
 {
   "id": "quiz-inference-more-than-two-means-att-2-formulas",
@@ -1132,7 +1177,70 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  (4 points) Latasha, Ben, and Kosumi compare three formulas in a nutritional experiment with laboratory rats. Each rat receives one formula. The students weigh each rat before and after the experiment and record its net weight gain in grams. They want to test whether the three formulas result in the same mean weight gain.   Formula A Formula B Formula C  58 32 42  20 54 46  60 49 30  47 58 61  18 65 64  30 39 63  20 25  47   Use a significance level of . Select the students' claim.   At least one of the population means is different.    Use the following hypotheses to complete the empty cells in the ANOVA table.   At least one of the population means is different.         Source df SS MS -value  Group  Error   Select your decision.  Reject .  Fail to reject .     "
+  "body": "  Latasha, Ben, and Kosumi compare three formulas in a nutritional experiment with laboratory rats. Each rat receives one formula. The students weigh each rat before and after the experiment and record its net weight gain in grams. They want to test whether the three formulas result in the same mean weight gain.   Formula A Formula B Formula C  58 32 42  20 54 46  60 49 30  47 58 61  18 65 64  30 39 63  20 25  47   Use a significance level of to test the student's claim.   "
+},
+{
+  "id": "quiz-describing-two-variables-att-1",
+  "level": "1",
+  "url": "quiz-describing-two-variables-att-1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Describing Two Variables Attempt 1",
+  "body": " Quiz: Describing Two Variables Attempt 1   Name:   cor(x, y, use = \"complete.obs\") # optional model = lm(y~x) model plot(x, y, ...) abline(model, col = \"red\", # Line color lwd = 2, # Line width lty = 1) # Line style 1 - 6       The scatterplots show two sets of bivariate data with the same response variable, . The first compares and . The second compares and .    Side-by-side plots on the same scale. For horizontal values below -2, y ranges from about -4.3 to 3.4 in the first plot and -4.5 to -0.7 in the second. Between 0 and 2 horizontally, y ranges from about -4.5 to 4.4 in the first and -0.5 to 3 in the second.    Which explanatory variable has a stronger relationship with the response variable ?          If the correlation coefficient is negative, which statement must be true?    There is no correlation between the variables.  The trend line can be used for prediction.  The calculation was done wrong.  The slope of the trend line is negative.  The slope of the trend line is positive.  There is a strong correlation between the variables.          Students are exploring the relationship between scores on the midterm exam and final exam in their math course. The table shows scores reported by their classmates.    Create a scatterplot to visualize the data.    Midterm Grade Final Grade  83 88  73 77  75 70  92 89  97 96    Empty scatterplot grid with midterm grade on the horizontal axis and final grade on the vertical axis. Both axes run from 68 to 100 in one-point grid steps.      Compute the correlation between a student's midterm grade and final grade.    Based on the scatterplot and the correlation, what kind of linear relationship, if any, is there between a student's midterm grade and final grade?     "
+},
+{
+  "id": "quiz-describing-two-variables-att-1-compare",
+  "level": "2",
+  "url": "quiz-describing-two-variables-att-1.html#quiz-describing-two-variables-att-1-compare",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The scatterplots show two sets of bivariate data with the same response variable, . The first compares and . The second compares and .    Side-by-side plots on the same scale. For horizontal values below -2, y ranges from about -4.3 to 3.4 in the first plot and -4.5 to -0.7 in the second. Between 0 and 2 horizontally, y ranges from about -4.5 to 4.4 in the first and -0.5 to 3 in the second.    Which explanatory variable has a stronger relationship with the response variable ?       "
+},
+{
+  "id": "quiz-describing-two-variables-att-1-negative-correlation",
+  "level": "2",
+  "url": "quiz-describing-two-variables-att-1.html#quiz-describing-two-variables-att-1-negative-correlation",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  If the correlation coefficient is negative, which statement must be true?    There is no correlation between the variables.  The trend line can be used for prediction.  The calculation was done wrong.  The slope of the trend line is negative.  The slope of the trend line is positive.  There is a strong correlation between the variables.     "
+},
+{
+  "id": "quiz-describing-two-variables-att-1-exam-scores",
+  "level": "2",
+  "url": "quiz-describing-two-variables-att-1.html#quiz-describing-two-variables-att-1-exam-scores",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Students are exploring the relationship between scores on the midterm exam and final exam in their math course. The table shows scores reported by their classmates.    Create a scatterplot to visualize the data.    Midterm Grade Final Grade  83 88  73 77  75 70  92 89  97 96    Empty scatterplot grid with midterm grade on the horizontal axis and final grade on the vertical axis. Both axes run from 68 to 100 in one-point grid steps.      Compute the correlation between a student's midterm grade and final grade.    Based on the scatterplot and the correlation, what kind of linear relationship, if any, is there between a student's midterm grade and final grade?   "
+},
+{
+  "id": "quiz-linear-regression-att-1",
+  "level": "1",
+  "url": "quiz-linear-regression-att-1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Linear Regression Attempt 1",
+  "body": " Quiz: Linear Regression Attempt 1   Name:   cor(x, y, use = \"complete.obs\") # optional model = lm(y~x) model plot(x, y, ...) abline(model, col = \"red\", # Line color lwd = 2, # Line width lty = 1) # Line style 1 - 6 cor.test (x, y)       Dr. Valehurst tests different fertilizer application rates to see how they relate to corn yield. For a random sample of plots, he records fertilizer application ( ) in kilograms per acre and crop yield ( ) in bushels per acre.   Fertilizer (kg\/acre) Crop yield (bushels\/acre)  86.8 319  92.3 318  96.4 322  104.3 334  109 364  109.8 344  126.3 365  128.6 393     Calculate the correlation coefficient, . Round to three decimal places.    What is the equation of the least-squares line? Round the slope and -intercept to three decimal places.    Based on the linear regression model, what percentage of the variation in is explained by the corresponding variation in ? Give your answer as a percent, rounded to one decimal place. Give your answer as a complete sentence as well.        Frederick conducts research on the environmental impact of automobiles. To investigate fuel economy, he collects data on a random sample of automobiles. Frederick records vehicle weight in hundreds of pounds and average fuel economy in miles per gallon (mpg).   Vehicle weight (hundreds of pounds) Fuel economy (mpg)  23.9 49.3  26 47.4  27.4 45.5  31.5 44.6  32.7 21.8  35.6 20.3  37.9 17.5  45.3 26.5  48.4 8.8     Test for a significant correlation at using and . What is the value of the test statistic, ? Round to three decimal places.    Calculate the -value. Round to four decimal places.    What is the decision of the test?    What is the conclusion?     "
+},
+{
+  "id": "quiz-linear-regression-att-1-corn",
+  "level": "2",
+  "url": "quiz-linear-regression-att-1.html#quiz-linear-regression-att-1-corn",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Dr. Valehurst tests different fertilizer application rates to see how they relate to corn yield. For a random sample of plots, he records fertilizer application ( ) in kilograms per acre and crop yield ( ) in bushels per acre.   Fertilizer (kg\/acre) Crop yield (bushels\/acre)  86.8 319  92.3 318  96.4 322  104.3 334  109 364  109.8 344  126.3 365  128.6 393     Calculate the correlation coefficient, . Round to three decimal places.    What is the equation of the least-squares line? Round the slope and -intercept to three decimal places.    Based on the linear regression model, what percentage of the variation in is explained by the corresponding variation in ? Give your answer as a percent, rounded to one decimal place. Give your answer as a complete sentence as well.   "
+},
+{
+  "id": "quiz-linear-regression-att-1-fuel",
+  "level": "2",
+  "url": "quiz-linear-regression-att-1.html#quiz-linear-regression-att-1-fuel",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Frederick conducts research on the environmental impact of automobiles. To investigate fuel economy, he collects data on a random sample of automobiles. Frederick records vehicle weight in hundreds of pounds and average fuel economy in miles per gallon (mpg).   Vehicle weight (hundreds of pounds) Fuel economy (mpg)  23.9 49.3  26 47.4  27.4 45.5  31.5 44.6  32.7 21.8  35.6 20.3  37.9 17.5  45.3 26.5  48.4 8.8     Test for a significant correlation at using and . What is the value of the test statistic, ? Round to three decimal places.    Calculate the -value. Round to four decimal places.    What is the decision of the test?    What is the conclusion?   "
 },
 {
   "id": "sec-quiz-basics-of-voting",
