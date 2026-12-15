@@ -1189,9 +1189,9 @@ var ptx_lunr_docs = [
   "body": " Quiz: Describing Two Variables Attempt 1   Name:   cor(x, y, use = \"complete.obs\") # optional model = lm(y~x) model plot(x, y, ...) abline(model, col = \"red\", # Line color lwd = 2, # Line width lty = 1) # Line style 1 - 6       The scatterplots show two sets of bivariate data with the same response variable, . The first compares and . The second compares and .    Side-by-side plots on the same scale. For horizontal values below -2, y ranges from about -4.3 to 3.4 in the first plot and -4.5 to -0.7 in the second. Between 0 and 2 horizontally, y ranges from about -4.5 to 4.4 in the first and -0.5 to 3 in the second.    Which explanatory variable has a stronger relationship with the response variable ?          If the correlation coefficient is negative, which statement must be true?    There is no correlation between the variables.  The trend line can be used for prediction.  The calculation was done wrong.  The slope of the trend line is negative.  The slope of the trend line is positive.  There is a strong correlation between the variables.          Students are exploring the relationship between scores on the midterm exam and final exam in their math course. The table shows scores reported by their classmates.    Create a scatterplot to visualize the data.    Midterm Grade Final Grade  83 88  73 77  75 70  92 89  97 96    Empty scatterplot grid with midterm grade on the horizontal axis and final grade on the vertical axis. Both axes run from 68 to 100 in one-point grid steps.      Compute the correlation between a student's midterm grade and final grade.    Based on the scatterplot and the correlation, what kind of linear relationship, if any, is there between a student's midterm grade and final grade?     "
 },
 {
-  "id": "quiz-describing-two-variables-att-1-compare",
+  "id": "quiz-describing-two-variables-att-1-3-1",
   "level": "2",
-  "url": "quiz-describing-two-variables-att-1.html#quiz-describing-two-variables-att-1-compare",
+  "url": "quiz-describing-two-variables-att-1.html#quiz-describing-two-variables-att-1-3-1",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
@@ -1216,6 +1216,42 @@ var ptx_lunr_docs = [
   "body": "  Students are exploring the relationship between scores on the midterm exam and final exam in their math course. The table shows scores reported by their classmates.    Create a scatterplot to visualize the data.    Midterm Grade Final Grade  83 88  73 77  75 70  92 89  97 96    Empty scatterplot grid with midterm grade on the horizontal axis and final grade on the vertical axis. Both axes run from 68 to 100 in one-point grid steps.      Compute the correlation between a student's midterm grade and final grade.    Based on the scatterplot and the correlation, what kind of linear relationship, if any, is there between a student's midterm grade and final grade?   "
 },
 {
+  "id": "quiz-describing-two-variables-att-2",
+  "level": "1",
+  "url": "quiz-describing-two-variables-att-2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Describing Two Variables Attempt 2",
+  "body": " Quiz: Describing Two Variables Attempt 2   Name:   cor(x, y, use = \"complete.obs\") # optional model = lm(y~x) model plot(x, y, ...) abline(model, col = \"red\", # Line color lwd = 2, # Line width lty = 1) # Line style 1 - 6       Here is a scatterplot for a set of bivariate data.    Scatterplot of 35 points. Most points on the left lie below the horizontal axis. On the right, many lie above it, and a few fall well below it. At x values above 2, y ranges from about -3.2 to 4.4.    What would you estimate the correlation coefficient to be?                 What are the minimum and maximum possible values of the correlation coefficient, ?        The table shows the price per T-shirt and the number of T-shirts sold at that price.    Create a scatterplot to visualize the data.    Price ($) Demand  10 19  11 19  11 18  17 15  14 14  16 13  18 11  15 17  19 13  20 10    Empty scatterplot grid with price in dollars on the horizontal axis and number of T-shirts sold on the vertical axis. Both axes run from 8 to 22 in one-unit grid steps.      Compute the correlation between the price per T-shirt and the number of T-shirts sold.    Based on the scatterplot and the correlation, what kind of linear relationship, if any, is there between the price per T-shirt and the number of T-shirts sold?     "
+},
+{
+  "id": "quiz-describing-two-variables-att-2-3-1",
+  "level": "2",
+  "url": "quiz-describing-two-variables-att-2.html#quiz-describing-two-variables-att-2-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Here is a scatterplot for a set of bivariate data.    Scatterplot of 35 points. Most points on the left lie below the horizontal axis. On the right, many lie above it, and a few fall well below it. At x values above 2, y ranges from about -3.2 to 4.4.    What would you estimate the correlation coefficient to be?              "
+},
+{
+  "id": "quiz-describing-two-variables-att-2-3-2",
+  "level": "2",
+  "url": "quiz-describing-two-variables-att-2.html#quiz-describing-two-variables-att-2-3-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  What are the minimum and maximum possible values of the correlation coefficient, ?   "
+},
+{
+  "id": "quiz-describing-two-variables-att-2-4-1",
+  "level": "2",
+  "url": "quiz-describing-two-variables-att-2.html#quiz-describing-two-variables-att-2-4-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  The table shows the price per T-shirt and the number of T-shirts sold at that price.    Create a scatterplot to visualize the data.    Price ($) Demand  10 19  11 19  11 18  17 15  14 14  16 13  18 11  15 17  19 13  20 10    Empty scatterplot grid with price in dollars on the horizontal axis and number of T-shirts sold on the vertical axis. Both axes run from 8 to 22 in one-unit grid steps.      Compute the correlation between the price per T-shirt and the number of T-shirts sold.    Based on the scatterplot and the correlation, what kind of linear relationship, if any, is there between the price per T-shirt and the number of T-shirts sold?   "
+},
+{
   "id": "quiz-linear-regression-att-1",
   "level": "1",
   "url": "quiz-linear-regression-att-1.html",
@@ -1225,22 +1261,49 @@ var ptx_lunr_docs = [
   "body": " Quiz: Linear Regression Attempt 1   Name:   cor(x, y, use = \"complete.obs\") # optional model = lm(y~x) model plot(x, y, ...) abline(model, col = \"red\", # Line color lwd = 2, # Line width lty = 1) # Line style 1 - 6 cor.test (x, y)       Dr. Valehurst tests different fertilizer application rates to see how they relate to corn yield. For a random sample of plots, he records fertilizer application ( ) in kilograms per acre and crop yield ( ) in bushels per acre.   Fertilizer (kg\/acre) Crop yield (bushels\/acre)  86.8 319  92.3 318  96.4 322  104.3 334  109 364  109.8 344  126.3 365  128.6 393     Calculate the correlation coefficient, . Round to three decimal places.    What is the equation of the least-squares line? Round the slope and -intercept to three decimal places.    Based on the linear regression model, what percentage of the variation in is explained by the corresponding variation in ? Give your answer as a percent, rounded to one decimal place. Give your answer as a complete sentence as well.        Frederick conducts research on the environmental impact of automobiles. To investigate fuel economy, he collects data on a random sample of automobiles. Frederick records vehicle weight in hundreds of pounds and average fuel economy in miles per gallon (mpg).   Vehicle weight (hundreds of pounds) Fuel economy (mpg)  23.9 49.3  26 47.4  27.4 45.5  31.5 44.6  32.7 21.8  35.6 20.3  37.9 17.5  45.3 26.5  48.4 8.8     Test for a significant correlation at using and . What is the value of the test statistic, ? Round to three decimal places.    Calculate the -value. Round to four decimal places.    What is the decision of the test?    What is the conclusion?     "
 },
 {
-  "id": "quiz-linear-regression-att-1-corn",
+  "id": "quiz-linear-regression-att-1-3-1",
   "level": "2",
-  "url": "quiz-linear-regression-att-1.html#quiz-linear-regression-att-1-corn",
+  "url": "quiz-linear-regression-att-1.html#quiz-linear-regression-att-1-3-1",
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
   "body": "  Dr. Valehurst tests different fertilizer application rates to see how they relate to corn yield. For a random sample of plots, he records fertilizer application ( ) in kilograms per acre and crop yield ( ) in bushels per acre.   Fertilizer (kg\/acre) Crop yield (bushels\/acre)  86.8 319  92.3 318  96.4 322  104.3 334  109 364  109.8 344  126.3 365  128.6 393     Calculate the correlation coefficient, . Round to three decimal places.    What is the equation of the least-squares line? Round the slope and -intercept to three decimal places.    Based on the linear regression model, what percentage of the variation in is explained by the corresponding variation in ? Give your answer as a percent, rounded to one decimal place. Give your answer as a complete sentence as well.   "
 },
 {
-  "id": "quiz-linear-regression-att-1-fuel",
+  "id": "quiz-linear-regression-att-1-4-1",
   "level": "2",
-  "url": "quiz-linear-regression-att-1.html#quiz-linear-regression-att-1-fuel",
+  "url": "quiz-linear-regression-att-1.html#quiz-linear-regression-att-1-4-1",
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
   "body": "  Frederick conducts research on the environmental impact of automobiles. To investigate fuel economy, he collects data on a random sample of automobiles. Frederick records vehicle weight in hundreds of pounds and average fuel economy in miles per gallon (mpg).   Vehicle weight (hundreds of pounds) Fuel economy (mpg)  23.9 49.3  26 47.4  27.4 45.5  31.5 44.6  32.7 21.8  35.6 20.3  37.9 17.5  45.3 26.5  48.4 8.8     Test for a significant correlation at using and . What is the value of the test statistic, ? Round to three decimal places.    Calculate the -value. Round to four decimal places.    What is the decision of the test?    What is the conclusion?   "
+},
+{
+  "id": "quiz-linear-regression-att-2",
+  "level": "1",
+  "url": "quiz-linear-regression-att-2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Linear Regression Attempt 2",
+  "body": " Quiz: Linear Regression Attempt 2   Name:   cor(x, y, use = \"complete.obs\") # optional model = lm(y~x) model plot(x, y, ...) abline(model, col = \"red\", # Line color lwd = 2, # Line width lty = 1) # Line style 1 - 6 cor.test (x, y)       Zeke, a researcher at Erie State Agricultural College, collected data on the trunk diameter and height of 10 black cherry trees. The trunk diameter, , is measured in inches at 4.5 feet above the ground. The tree height, , is measured in feet.    Trunk diameter (inches)  24.6 22.9 23.3  15.4 21 23.8  19.4 12.5 12.9  22.6    Height (feet)  80 72 87  67 69 86  84 69 64  86      Determine a linear model for the black cherry tree data. Round the slope and -intercept to three decimal places.    Use the model to estimate the height, in feet, of a tree with a trunk diameter of inches. Round to one decimal place.    Use the model to estimate the height, in feet, of a tree with a trunk diameter of inches. Round to one decimal place.    Which height estimate from parts (b) and (c) is more reliable? Exlain why?        Hudson conducts research on the environmental impact of automobiles. To investigate fuel economy, he collects data on a random sample of automobiles. Hudson records vehicle weight in hundreds of pounds and average fuel economy in miles per gallon (mpg).   Vehicle weight (hundreds of pounds) Fuel economy (mpg)  25.1 47.6  26.5 30.3  27.3 47.3  28.9 43.4  35 35.6  37.3 14.8  42 33  47.7 8  48.8 23.4  49.3 23.6     Test for a significant correlation at using and . What is the value of the test statistic, ? Round to three decimal places.    Calculate the -value. Round to four decimal places.    What is the decision of the test?    What is the conclusion?     "
+},
+{
+  "id": "quiz-linear-regression-att-2-3-1",
+  "level": "2",
+  "url": "quiz-linear-regression-att-2.html#quiz-linear-regression-att-2-3-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Zeke, a researcher at Erie State Agricultural College, collected data on the trunk diameter and height of 10 black cherry trees. The trunk diameter, , is measured in inches at 4.5 feet above the ground. The tree height, , is measured in feet.    Trunk diameter (inches)  24.6 22.9 23.3  15.4 21 23.8  19.4 12.5 12.9  22.6    Height (feet)  80 72 87  67 69 86  84 69 64  86      Determine a linear model for the black cherry tree data. Round the slope and -intercept to three decimal places.    Use the model to estimate the height, in feet, of a tree with a trunk diameter of inches. Round to one decimal place.    Use the model to estimate the height, in feet, of a tree with a trunk diameter of inches. Round to one decimal place.    Which height estimate from parts (b) and (c) is more reliable? Exlain why?   "
+},
+{
+  "id": "quiz-linear-regression-att-2-4-1",
+  "level": "2",
+  "url": "quiz-linear-regression-att-2.html#quiz-linear-regression-att-2-4-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Hudson conducts research on the environmental impact of automobiles. To investigate fuel economy, he collects data on a random sample of automobiles. Hudson records vehicle weight in hundreds of pounds and average fuel economy in miles per gallon (mpg).   Vehicle weight (hundreds of pounds) Fuel economy (mpg)  25.1 47.6  26.5 30.3  27.3 47.3  28.9 43.4  35 35.6  37.3 14.8  42 33  47.7 8  48.8 23.4  49.3 23.6     Test for a significant correlation at using and . What is the value of the test statistic, ? Round to three decimal places.    Calculate the -value. Round to four decimal places.    What is the decision of the test?    What is the conclusion?   "
 },
 {
   "id": "sec-quiz-basics-of-voting",
