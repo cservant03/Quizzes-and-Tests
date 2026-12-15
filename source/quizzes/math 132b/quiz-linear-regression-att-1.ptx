@@ -24,7 +24,7 @@
   </introduction>
 
   <page>
-    <exercise xml:id="quiz-linear-regression-att-1-corn">
+    <exercise>
       <introduction>
         <p>Dr. Valehurst tests different fertilizer application rates to see how they relate to corn yield. For a random sample of plots, he records fertilizer application (<m>x</m>) in kilograms per acre and crop yield (<m>y</m>) in bushels per acre.</p>
         <tabular halign="center">
@@ -52,7 +52,7 @@
   </page>
 
   <page>
-    <exercise xml:id="quiz-linear-regression-att-1-fuel">
+    <exercise>
       <introduction>
         <p>Frederick conducts research on the environmental impact of automobiles. To investigate fuel economy, he collects data on a random sample of automobiles. Frederick records vehicle weight in hundreds of pounds and average fuel economy in miles per gallon (mpg).</p>
         <tabular halign="center">

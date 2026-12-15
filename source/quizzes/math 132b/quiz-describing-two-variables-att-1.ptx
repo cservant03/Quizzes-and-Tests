@@ -22,7 +22,7 @@
   </introduction>
   
   <page>
-    <exercise xml:id="quiz-describing-two-variables-att-1-compare">
+    <exercise>
       <statement>
         <p>The scatterplots show two sets of bivariate data with the same response variable, <m>y</m>. The first compares <m>x</m> and <m>y</m>. The second compares <m>w</m> and <m>y</m>.</p>
         <sidebyside widths="49% 48%" margins="0% 0%" valign="top">

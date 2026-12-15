@@ -62,8 +62,10 @@
       <xi:include href="./quizzes/math 132b/quiz-inference-more-than-two-means-att-2.ptx"/>
 
       <xi:include href="./quizzes/math 132b/quiz-describing-two-variables-att-1.ptx"/>
+      <xi:include href="./quizzes/math 132b/quiz-describing-two-variables-att-2.ptx"/>
 
       <xi:include href="./quizzes/math 132b/quiz-linear-regression-att-1.ptx"/>
+      <xi:include href="./quizzes/math 132b/quiz-linear-regression-att-2.ptx"/>
     </chapter>
 
     <chapter xml:id="lib-art-quizzes">
