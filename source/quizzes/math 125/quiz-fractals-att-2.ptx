@@ -4,7 +4,7 @@
     <p>Name: <fillin characters="45"/></p>
     <assemblage>
       <p>
-        <me>i^2=-1\qquad (a+bi)^2=a^2-b^2+2abi\qquad z_0=0,\quad z_{n+1}=z_n^2+c</me>
+        <me>D=\dfrac{\ln C}{\ln S}\qquad i^2=-1\qquad z_0=0,\quad z_{n+1}=z_n^2+c</me>
       </p>
     </assemblage>
   </introduction>
@@ -15,7 +15,7 @@
           Use the initiator and generator shown to draw Stage 2 on the grid. Starting at the left dot,
           replace each segment between dots in Stage 1 with a scaled, rotated copy of the generator.
         </p>
-        <image source="images/fractals/quiz-fractals-att-2-drawing.png" width="100%">
+        <image source="images/quiz-fractals-att-2-drawing.png" width="100%">
           <shortdescription>The initiator, the generator, and a blank grid for drawing Stage 2.</shortdescription>
           <description>
             <p>
@@ -39,6 +39,8 @@
         </p>
       </statement>
     </exercise>
+  </page>
+  <page>
     <exercise xml:id="quiz-fractals-att-2-orbit" workspace="0.8in">
       <statement>
         <sidebyside widths="53% 43%" margins="0%" valign="middle">
@@ -56,7 +58,7 @@
               give its smallest period.
             </p>
           </stack>
-          <image source="images/fractals/quiz-fractals-att-2-orbit.png">
+          <image source="images/quiz-fractals-att-2-orbit.png">
             <shortdescription>Connected points showing the first 200 terms after zero in the complex plane.</shortdescription>
             <description>
               <p>

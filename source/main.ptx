@@ -138,6 +138,7 @@
       <xi:include href="./quizzes/math 125/quiz-probability-att-2.ptx"/>
 
       <xi:include href="./quizzes/math 125/quiz-fractals-att-1.ptx"/>
+      <xi:include href="./quizzes/math 125/quiz-fractals-att-2.ptx"/>
     </chapter>
     </book>
   </pretext>

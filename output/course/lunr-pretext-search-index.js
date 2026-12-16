@@ -3059,6 +3059,42 @@ var ptx_lunr_docs = [
   "number": "3",
   "title": "",
   "body": "  For the Mandelbrot sequence with , calculate , , , and . Show your work and write each term in form.   "
+},
+{
+  "id": "quiz-fractals-att-2",
+  "level": "1",
+  "url": "quiz-fractals-att-2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Quiz: Fractals Attempt 2",
+  "body": " Quiz: Fractals Attempt 2   Name:           Use the initiator and generator shown to draw Stage 2 on the grid. Starting at the left dot, replace each segment between dots in Stage 1 with a scaled, rotated copy of the generator.   The initiator, the generator, and a blank grid for drawing Stage 2.   The initiator (Stage 0) is a horizontal segment running from left to right. The generator (Stage 1) has the same endpoints. It takes eight equal steps, moving right, up, right, down, down, right, up, and right. A dot marks each endpoint, including the point between the two downward steps. The Stage 2 grid is 16 squares wide and 12 squares high. A dot marks the midpoint of each vertical side. The left dot is the start and the right dot is the end.        Use the Mandelbrot rule with to find , , , and . Show your work. What is ? Explain how you can tell without calculating every term.          The graph shows the Mandelbrot orbit for . The large dot marks . Segments connect consecutive terms.  Does the sequence appear to escape, approach a fixed value, or approach a periodic cycle? Explain how the graph supports your answer.  If it approaches a fixed value, estimate it. If it approaches a cycle, give its smallest period.    Connected points showing the first 200 terms after zero in the complex plane.   Each point is given as (real part, imaginary part). The large dot is at . The next four points, rounded to three decimal places, are , , , and . Later points include at , at , and , , and all at to this precision.        "
+},
+{
+  "id": "quiz-fractals-att-2-draw",
+  "level": "2",
+  "url": "quiz-fractals-att-2.html#quiz-fractals-att-2-draw",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Use the initiator and generator shown to draw Stage 2 on the grid. Starting at the left dot, replace each segment between dots in Stage 1 with a scaled, rotated copy of the generator.   The initiator, the generator, and a blank grid for drawing Stage 2.   The initiator (Stage 0) is a horizontal segment running from left to right. The generator (Stage 1) has the same endpoints. It takes eight equal steps, moving right, up, right, down, down, right, up, and right. A dot marks each endpoint, including the point between the two downward steps. The Stage 2 grid is 16 squares wide and 12 squares high. A dot marks the midpoint of each vertical side. The left dot is the start and the right dot is the end.     "
+},
+{
+  "id": "quiz-fractals-att-2-terms",
+  "level": "2",
+  "url": "quiz-fractals-att-2.html#quiz-fractals-att-2-terms",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Use the Mandelbrot rule with to find , , , and . Show your work. What is ? Explain how you can tell without calculating every term.   "
+},
+{
+  "id": "quiz-fractals-att-2-orbit",
+  "level": "2",
+  "url": "quiz-fractals-att-2.html#quiz-fractals-att-2-orbit",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "    The graph shows the Mandelbrot orbit for . The large dot marks . Segments connect consecutive terms.  Does the sequence appear to escape, approach a fixed value, or approach a periodic cycle? Explain how the graph supports your answer.  If it approaches a fixed value, estimate it. If it approaches a cycle, give its smallest period.    Connected points showing the first 200 terms after zero in the complex plane.   Each point is given as (real part, imaginary part). The large dot is at . The next four points, rounded to three decimal places, are , , , and . Later points include at , at , and , , and all at to this precision.      "
 }
 ]
 
